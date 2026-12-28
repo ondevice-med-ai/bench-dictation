@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "benchmark": "dictation-v1",
+  "suites": [
+    {
+      "suite": "dictation-en-public-v1",
+      "metrics": {
+        "critical-error-rate": {
+          "denominator": "Marked items (medicines, numbers, negations, sides) in all cases with speech. Wrong, missing or split items count as errors.",
+          "tolerance_absolute": 0.02,
+          "direction": "lower"
+        },
+        "medication-error-rate": {
+          "denominator": "Marked medicines.",
+          "tolerance_absolute": 0.03,
+          "direction": "lower"
+        },
+        "number-error-rate": {
+          "denominator": "Marked numbers, doses and values.",
+          "tolerance_absolute": 0.03,
+          "direction": "lower"
+        },
+        "negation-error-rate": {
+          "denominator": "Marked negations.",
+          "tolerance_absolute": 0.05,
+          "direction": "lower"
+        },
+        "side-error-rate": {
+          "denominator": "Marked left and right.",
+          "tolerance_absolute": 0.05,
+          "direction": "lower"
+        },
+        "word-error-rate": {
+          "denominator": "Words of the references: substitutions, omissions and additions, after the normalisation of numbers and units.",
+          "tolerance_absolute": 0.02,
+          "direction": "lower"
+        },
+        "text-without-speech": {
+          "denominator": "Count of recordings without speech for which text was written.",
+          "tolerance_absolute": 0,
+          "direction": "lower"
+        }
+      },
+      "runs": [
+        {
+          "run": "faster-whisper-small/2026-12-28_rtx4050-laptop_matteolai",
+          "label": "self-reported",
+          "reruns": [],
+          "candidate": "faster-whisper-small/r1",
+          "operator": "MatteoLai",
+          "date": "2026-12-28",
+          "device": "rtx4050-laptop",
+          "reproduces": null,
+          "evidence_class": "retrospective",
+          "environment": {
+            "device": "rtx4050-laptop",
+            "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+            "ram_gib": 15.7,
+            "os": "Windows 11",
+            "accelerators": [],
+            "runtime": {
+              "engine": "faster-whisper",
+              "version": "1.2.1",
+              "backend": "CTranslate2 CPU int8",
+              "threads": 4
+            },
+            "settings": {
+              "power": "plugged-in"
+            }
+          },
+          "counts": {
+            "total": 46,
+            "ok": 45,
+            "abstained": 1,
+            "failed": 0
+          },
+          "metrics": {
+            "critical-error-rate": 0.18,
+            "medication-error-rate": 0.611111,
+            "number-error-rate": 0.009434,
+            "negation-error-rate": 0.071429,
+            "side-error-rate": 0.0,
+            "word-error-rate": 0.053608,
+            "text-without-speech": 1
+          },
+          "timing": {
+            "scope": "warm-end-to-end",
+            "unit": "s/case",
+            "repeats": 2,
+            "samples": 92,
+            "median": 1.7994,
+            "p95": 3.7701
+          }
+        }
+      ]
+    }
+  ]
+}

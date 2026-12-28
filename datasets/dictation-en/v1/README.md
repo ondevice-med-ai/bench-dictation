@@ -44,4 +44,4 @@ A recording without speech has the reference `{"status": "abstain"}`.
 
 ## Limits
 
-No clinician has reviewed the texts yet, and nobody has checked the pronunciation of every medicine by ear. The speech has no hesitations, corrections or spoken punctuation.
+No clinician has reviewed the texts yet, and nobody has checked the pronunciation of every medicine by ear. As a first check, a larger model ([Whisper large-v3 turbo](https://huggingface.co/deepdml/faster-whisper-large-v3-turbo-ct2), 8-bit) transcribed the 28 clean dictations: it got 8 of the 31 medicines wrong, against 17 for the baseline. Some of those 8, such as furosemide and amoxicillin, may be pronounced badly by the synthetic voice. The speech has no hesitations, corrections or spoken punctuation.

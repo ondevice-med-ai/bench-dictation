@@ -13,6 +13,12 @@ This repository measures it: synthetic dictations, known answers, one scorer for
 
 Here one person dictates. Transcribing a whole visit, with several people speaking, is a different task and will have its own benchmark.
 
+## Results so far
+
+Only the baseline has been measured, on a laptop processor. It wrote almost every number and dose correctly (1 error in 106), but got **33 of 54 medicines wrong**: "sertraline" became "search-reline". It also wrote a word when there was only background noise. It took about 2 seconds per dictation.
+
+So the most useful improvement today is recognising the names of medicines, without losing speed. The voices are synthetic: read the [limits](TASK.md#limits-of-these-results) before quoting a number.
+
 ## Add your model
 
 Give this repository to your coding agent and write:

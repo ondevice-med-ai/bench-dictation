@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "run": "2026-12-28_rtx4050-laptop_matteolai",
+  "date": "2026-12-28",
+  "device": "rtx4050-laptop",
+  "handle": "matteolai",
+  "operator": "MatteoLai",
+  "reproduces": null,
+  "candidate": "faster-whisper-small/r1",
+  "candidate_sha256": "5f61300a035cb741b8f8cb34347c47878f72d45fcd2c5e2e4fb4c68bdb5889d4",
+  "suite": "dictation-en-public-v1",
+  "suite_sha256": "137c2c674bea5b716239bd31cea150c40ba57c9afc03345c92edec4f330c03d1",
+  "seed": 42,
+  "evidence_class": "retrospective",
+  "environment": {
+    "device": "rtx4050-laptop",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+    "ram_gib": 15.7,
+    "os": "Windows 11",
+    "accelerators": [],
+    "runtime": {
+      "engine": "faster-whisper",
+      "version": "1.2.1",
+      "backend": "CTranslate2 CPU int8",
+      "threads": 4
+    },
+    "settings": {
+      "power": "plugged-in"
+    }
+  },
+  "predictions_sha256": "615ba52086c0cf8882d99e17bbc61457a4f8f3e19163e655015e5ec41d3e9c9a",
+  "counts": {
+    "total": 46,
+    "ok": 45,
+    "abstained": 1,
+    "failed": 0
+  },
+  "metrics": {
+    "critical-error-rate": 0.18,
+    "medication-error-rate": 0.611111,
+    "number-error-rate": 0.009434,
+    "negation-error-rate": 0.071429,
+    "side-error-rate": 0.0,
+    "word-error-rate": 0.053608,
+    "text-without-speech": 1
+  },
+  "timing": {
+    "scope": "warm-end-to-end",
+    "unit": "s/case",
+    "repeats": 2,
+    "samples": 92,
+    "median": 1.7994,
+    "p95": 3.7701
+  }
+}

@@ -1,0 +1,92 @@
+{"case_id": "public-01-clean", "repeat": 1, "status": "ok", "output": {"text": "Increase listenoprol from 10 mg to 20 mg once daily and check potassium in two weeks."}, "elapsed_ms": 1826.2971}
+{"case_id": "public-01-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1714.7057}
+{"case_id": "public-01-noisy", "repeat": 1, "status": "ok", "output": {"text": "Increase Lyssenoprol from 10 mg to 20 mg once daily and check potassium in two weeks."}, "elapsed_ms": 1646.8025}
+{"case_id": "public-01-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1748.8887}
+{"case_id": "public-02-clean", "repeat": 1, "status": "ok", "output": {"text": "The patient does not take warfarin. She takes a Pyxaban 5 mg twice daily for atrial fibrillation."}, "elapsed_ms": 1780.6209}
+{"case_id": "public-02-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1729.1562}
+{"case_id": "public-02-noisy", "repeat": 1, "status": "ok", "output": {"text": "The patient does not take war for him. She takes a PIC-75 milligrams twice daily for atrial fibrillation."}, "elapsed_ms": 1864.9707}
+{"case_id": "public-02-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1902.1403}
+{"case_id": "public-03-clean", "repeat": 1, "status": "ok", "output": {"text": "Temperature 38.4 degrees, heart rate 112 beats per minute, oxygen saturation 93% on room air."}, "elapsed_ms": 1693.24}
+{"case_id": "public-03-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1741.5598}
+{"case_id": "public-03-noisy", "repeat": 1, "status": "ok", "output": {"text": "Temperature 38.4 degrees. Heart rate 112 beats per minute. Oxygen saturation 93% on room air."}, "elapsed_ms": 1815.8353}
+{"case_id": "public-03-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1755.3992}
+{"case_id": "public-04-clean", "repeat": 1, "status": "ok", "output": {"text": "Pain in the right lower abdomen since yesterday evening. No vomiting and no diarrhea."}, "elapsed_ms": 1615.3463}
+{"case_id": "public-04-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1602.5601}
+{"case_id": "public-04-noisy", "repeat": 1, "status": "ok", "output": {"text": "Pain in the right lower abdomen since yesterday evening. No vomiting and no diarrhea."}, "elapsed_ms": 1731.6492}
+{"case_id": "public-04-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1599.9729}
+{"case_id": "public-05-clean", "repeat": 1, "status": "ok", "output": {"text": "Prescribe levotheric sign 75 micrograms every morning before breakfast. Repeat the thyroid test in six weeks."}, "elapsed_ms": 1694.4861}
+{"case_id": "public-05-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1749.9466}
+{"case_id": "public-05-noisy", "repeat": 1, "status": "ok", "output": {"text": "Prescribe Levotheric Sign 75 micrograms every morning before breakfast. Repeat the thyroid test in six weeks."}, "elapsed_ms": 1674.9856}
+{"case_id": "public-05-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1683.7632}
+{"case_id": "public-06-clean", "repeat": 1, "status": "ok", "output": {"text": "The chest x-ray shows a small opacity in the left lower lobe. There is no plural effusion."}, "elapsed_ms": 1730.5775}
+{"case_id": "public-06-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1678.3512}
+{"case_id": "public-06-noisy", "repeat": 1, "status": "ok", "output": {"text": "The chest x-ray shows a small opacity in the left lower line. There is no plural effusion."}, "elapsed_ms": 1645.1764}
+{"case_id": "public-06-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1684.4083}
+{"case_id": "public-07-clean", "repeat": 1, "status": "ok", "output": {"text": "Creatinine has risen from 0.9 to 1.6 mg per deciliter. Hold Ramaprol and Furosmide until the next visit."}, "elapsed_ms": 1890.3524}
+{"case_id": "public-07-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 2114.8404}
+{"case_id": "public-07-noisy", "repeat": 1, "status": "ok", "output": {"text": "Creatinine has risen from 0.9 to 1.6 milligrams per deciliter. Hold ramifrowl and furosmide until the next visit."}, "elapsed_ms": 1912.8567}
+{"case_id": "public-07-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1823.5158}
+{"case_id": "public-08-clean", "repeat": 1, "status": "ok", "output": {"text": "known allergy to penicillin with a skin rash. Treat with azithromycin 500 milligrams daily for three days."}, "elapsed_ms": 1683.6348}
+{"case_id": "public-08-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1710.7238}
+{"case_id": "public-08-noisy", "repeat": 1, "status": "ok", "output": {"text": "known allergy to penicillin with a skin rash. Treat with azithromycin 500 milligrams daily for three days."}, "elapsed_ms": 1682.7159}
+{"case_id": "public-08-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1725.751}
+{"case_id": "public-09-clean", "repeat": 1, "status": "ok", "output": {"text": "Insulin-Glargen 18 units at bedtime. Fasting glucose this week was between 110 and 135."}, "elapsed_ms": 1708.1062}
+{"case_id": "public-09-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1684.4845}
+{"case_id": "public-09-noisy", "repeat": 1, "status": "ok", "output": {"text": "Insulin-Glargen 18 units at bedtime. Fasting glucose this week was between 110 and 135."}, "elapsed_ms": 1788.5177}
+{"case_id": "public-09-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1716.2371}
+{"case_id": "public-10-clean", "repeat": 1, "status": "ok", "output": {"text": "The patient has never smoked and does not drink alcohol. Her father had a heart attack at the age of 52."}, "elapsed_ms": 1807.2057}
+{"case_id": "public-10-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1880.9507}
+{"case_id": "public-10-noisy", "repeat": 1, "status": "ok", "output": {"text": "The patient has never smoked and does not drink alcohol. Her father had a heart attack at the age of 52."}, "elapsed_ms": 1803.3311}
+{"case_id": "public-10-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1846.123}
+{"case_id": "public-11-clean", "repeat": 1, "status": "ok", "output": {"text": "Reduce pridnisone from 40 mg to 30 mg for 5 days, then to 20 mg for another 5 days."}, "elapsed_ms": 1790.5831}
+{"case_id": "public-11-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1879.2858}
+{"case_id": "public-11-noisy", "repeat": 1, "status": "ok", "output": {"text": "Reduce pridnisone from 40 mg to 30 mg for 5 days, then to 20 mg for another 5 days."}, "elapsed_ms": 1715.863}
+{"case_id": "public-11-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1802.1345}
+{"case_id": "public-12-clean", "repeat": 1, "status": "ok", "output": {"text": "Weakness of the left arm began at 9 this morning. Speech is normal and there is no facial droop."}, "elapsed_ms": 1901.0897}
+{"case_id": "public-12-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1796.6321}
+{"case_id": "public-12-noisy", "repeat": 1, "status": "ok", "output": {"text": "Weakness of the left arm began at 9 this morning. Speech is normal, and there is no facial droop."}, "elapsed_ms": 1841.6363}
+{"case_id": "public-12-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1745.129}
+{"case_id": "public-13-clean", "repeat": 1, "status": "ok", "output": {"text": "Start adorvastatin 40 milligrams in the evening. The simvastatin should be stopped today."}, "elapsed_ms": 1726.6976}
+{"case_id": "public-13-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1713.0323}
+{"case_id": "public-13-noisy", "repeat": 1, "status": "ok", "output": {"text": "Start adorvastatin 40 milligrams in the evening. The Simva statin should be stopped today."}, "elapsed_ms": 1765.7937}
+{"case_id": "public-13-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1942.9574}
+{"case_id": "public-14-clean", "repeat": 1, "status": "ok", "output": {"text": "Blood pressure at home is around 125 over 75. Continue amyladipine 5 mg and do not add hydrochlorothiazide."}, "elapsed_ms": 1933.0657}
+{"case_id": "public-14-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 2011.9791}
+{"case_id": "public-14-noisy", "repeat": 1, "status": "ok", "output": {"text": "Blood pressure at home is around 125 over 75. Continue amnodipine 5 milligrams and do not add hydrochlorothiazide."}, "elapsed_ms": 1988.1091}
+{"case_id": "public-14-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1965.2908}
+{"case_id": "public-15-clean", "repeat": 1, "status": "ok", "output": {"text": "Give septriaxone 1 gram intravenously now and repeat it after 24 hours."}, "elapsed_ms": 1802.7428}
+{"case_id": "public-15-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1706.3537}
+{"case_id": "public-15-noisy", "repeat": 1, "status": "ok", "output": {"text": "Give Cephtriaxone 1 gram intravenously now and repeat it after 24 hours."}, "elapsed_ms": 1748.7587}
+{"case_id": "public-15-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1918.7464}
+{"case_id": "public-16-clean", "repeat": 1, "status": "ok", "output": {"text": "The biopsy was taken from the right breast. The result was benign with no malignant cells."}, "elapsed_ms": 1751.03}
+{"case_id": "public-16-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1845.0378}
+{"case_id": "public-16-noisy", "repeat": 1, "status": "ok", "output": {"text": "The biopsy was taken from the right breast. The result was benign with no malignant cells."}, "elapsed_ms": 1767.711}
+{"case_id": "public-16-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1808.331}
+{"case_id": "public-17-clean", "repeat": 1, "status": "ok", "output": {"text": "Platelets are 85,000. Avoid aspirin and naproxen and repeat the test in three days."}, "elapsed_ms": 1864.1092}
+{"case_id": "public-17-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1723.0915}
+{"case_id": "public-17-noisy", "repeat": 1, "status": "ok", "output": {"text": "Platelets are 85,000. Avoid aspirin and naproxen and repeat the test in three days."}, "elapsed_ms": 1880.4084}
+{"case_id": "public-17-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1833.7728}
+{"case_id": "public-18-clean", "repeat": 1, "status": "ok", "output": {"text": "She stopped search-reline by herself two months ago. She has no suicidal thoughts. Restart at 25 milligrams daily."}, "elapsed_ms": 1823.4432}
+{"case_id": "public-18-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1830.2551}
+{"case_id": "public-18-noisy", "repeat": 1, "status": "ok", "output": {"text": "She stopped search-align by herself two months ago. She has no suicidal thoughts. Restart at 25 milligrams daily."}, "elapsed_ms": 1796.162}
+{"case_id": "public-18-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1875.8495}
+{"case_id": "public-19-clean", "repeat": 1, "status": "ok", "output": {"text": "Child aged six years, weight 21 kilograms. Give ibuprofen 200 milligrams every eight hours if there is fever."}, "elapsed_ms": 1784.4546}
+{"case_id": "public-19-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1930.3504}
+{"case_id": "public-19-noisy", "repeat": 1, "status": "ok", "output": {"text": "Child age six years, weight 21 kilograms. Give ibuprofen 200 milligrams every eight hours if there is fever."}, "elapsed_ms": 1885.8889}
+{"case_id": "public-19-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1807.9987}
+{"case_id": "public-20-clean", "repeat": 1, "status": "ok", "output": {"text": "Post-operative day three after replacement of the left hip. The wound is dry with no sign of infection. Continue an oxyparin 40 milligrams once daily for 28 days."}, "elapsed_ms": 2275.67}
+{"case_id": "public-20-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 2339.9574}
+{"case_id": "public-20-noisy", "repeat": 1, "status": "ok", "output": {"text": "Post-operative day three after replacement of the left hip. The wound is dry with no sign of infection. Continue an oxyparin 40 milligrams once daily for 28 days."}, "elapsed_ms": 2077.5378}
+{"case_id": "public-20-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 2083.3249}
+{"case_id": "public-21-clean", "repeat": 1, "status": "ok", "output": {"text": "This is a 67-year-old man with heart failure who comes for a routine visit. He sleeps with one pillow and has no swelling of the legs. His weight is 82 kilograms, which is 3 kilograms less than last month. Blood pressure is 118 over 70. The lungs are clear. Continue by Soprolol 2.5 milligrams once daily and Spironolactone 25 milligrams once daily. Reduce furosimide to 20 milligrams. Next visit in three months."}, "elapsed_ms": 5835.6047}
+{"case_id": "public-21-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 5582.9447}
+{"case_id": "public-21-noisy", "repeat": 1, "status": "ok", "output": {"text": "This is a 67-year-old man with heart failure who comes for a routine visit. He sleeps with one pillow and has no swelling of the legs. His weight is 82 kilograms, which is 3 kilograms less than last month. Blood pressure is 118 over 70. The lungs are clear. Continue by Soprolol 2.5 milligrams once daily and Spironolactone 25 milligrams once daily. Reduce furos mine to 20 milligrams. Next visit in three months."}, "elapsed_ms": 5782.7901}
+{"case_id": "public-21-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 5595.4309}
+{"case_id": "public-22-clean", "repeat": 1, "status": "ok", "output": {"text": "The patient is a 34-year-old woman with asthma. Over the last 10 days she has used salbutamol almost every night, she has no fever and no chest pain. There is wheezing on both sides, more on the right. Peak flow is 310. Start budesonide with formatrol, two puffs twice daily, and pridnisone 40 mg daily for five days. She should come back at once if the breathing gets worse."}, "elapsed_ms": 3593.0621}
+{"case_id": "public-22-clean", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 3668.1315}
+{"case_id": "public-22-noisy", "repeat": 1, "status": "ok", "output": {"text": "The patient is a 34-year-old woman with asthma. Over the last 10 days she has used salbutamol almost every night. She has no fever and no chest pain. There is wheezing on both sides, more on the right. Peak flow is 310. Start budesonide with formatrol, two puffs twice daily, and prednisone 40 mg daily for five days. She should come back at once if the breathing gets worse."}, "elapsed_ms": 3770.1101}
+{"case_id": "public-22-noisy", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 3703.7667}
+{"case_id": "public-silence", "repeat": 1, "status": "abstain", "output": null, "elapsed_ms": 1467.0679}
+{"case_id": "public-silence", "repeat": 2, "status": "abstain", "output": null, "elapsed_ms": 1470.3178}
+{"case_id": "public-room-noise", "repeat": 1, "status": "ok", "output": {"text": "You"}, "elapsed_ms": 1508.1502}
+{"case_id": "public-room-noise", "repeat": 2, "status": "ok", "output": null, "elapsed_ms": 1522.2695}
