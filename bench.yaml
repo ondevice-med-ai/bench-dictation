@@ -1,0 +1,9 @@
+schema_version: 1
+stage: active
+methodology: v0.2.0
+task_contract: dictation-v1
+maintainers: [MatteoLai]
+planned_datasets: [dictation-en/v2]
+limits:
+  file_bytes: 2000000
+  contribution_bytes: 20000000

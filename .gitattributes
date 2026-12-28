@@ -1,0 +1,4 @@
+# LF everywhere, so that the digests in manifests and suites hold on every system.
+* text=auto eol=lf
+*.wav binary
+*.flac binary

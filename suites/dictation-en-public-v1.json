@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "dictation-en-public-v1",
+  "methodology_tag": "v0.2.0",
+  "task_contract": {
+    "id": "dictation-v1",
+    "sha256": "7befb72abf6fb2d168ad228dacb401d186e2794c7f9a8578433a072addfa0cb4"
+  },
+  "dataset": {
+    "id": "dictation-en",
+    "version": "v1",
+    "split": "public",
+    "manifest_sha256": "dced4f847b899bfbd961296a34a873ef564519eed163be544227cb7f25aca082"
+  },
+  "scorer": {
+    "sha256": "a8fb1c8a47c5e99e78affdee4347ae5c8bd0a1515d030e26f6c77ca0ff0cf0d1"
+  },
+  "selectors": {
+    "languages": [],
+    "input_modes": [],
+    "subsets": []
+  },
+  "protocol": {
+    "preprocessing": "None. The adapter receives the path of a 16 kHz mono WAV file.",
+    "controls": [
+      "silence",
+      "room-noise"
+    ],
+    "seed": 42,
+    "repeats": 2,
+    "quality_repeat": 1,
+    "timeout_ms": 120000,
+    "timing_scope": "warm-end-to-end",
+    "timing_unit": "s/case"
+  },
+  "metrics": {
+    "critical-error-rate": {
+      "denominator": "Marked items (medicines, numbers, negations, sides) in all cases with speech. Wrong, missing or split items count as errors.",
+      "tolerance_absolute": 0.02,
+      "direction": "lower"
+    },
+    "medication-error-rate": {
+      "denominator": "Marked medicines.",
+      "tolerance_absolute": 0.03,
+      "direction": "lower"
+    },
+    "number-error-rate": {
+      "denominator": "Marked numbers, doses and values.",
+      "tolerance_absolute": 0.03,
+      "direction": "lower"
+    },
+    "negation-error-rate": {
+      "denominator": "Marked negations.",
+      "tolerance_absolute": 0.05,
+      "direction": "lower"
+    },
+    "side-error-rate": {
+      "denominator": "Marked left and right.",
+      "tolerance_absolute": 0.05,
+      "direction": "lower"
+    },
+    "word-error-rate": {
+      "denominator": "Words of the references: substitutions, omissions and additions, after the normalisation of numbers and units.",
+      "tolerance_absolute": 0.02,
+      "direction": "lower"
+    },
+    "text-without-speech": {
+      "denominator": "Count of recordings without speech for which text was written.",
+      "tolerance_absolute": 0,
+      "direction": "lower"
+    }
+  }
+}

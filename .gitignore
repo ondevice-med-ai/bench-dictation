@@ -1,0 +1,11 @@
+.local/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+# Model weights are never committed.
+*.bin
+*.gguf
+*.onnx
+*.pt
+*.safetensors

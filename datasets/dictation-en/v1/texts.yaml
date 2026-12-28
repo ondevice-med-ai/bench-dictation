@@ -1,0 +1,33 @@
+# Invented dictations. Marks: {med:...} medicine, {num:...} number, dose or value, {neg:...} negation, {side:...} side.
+# The text without the marks is what the voice reads and the reference transcript.
+dev:
+  - "Patient seen today for a follow up of type two diabetes. Continue {med:metformin} {num:five hundred milligrams} twice daily."
+  - "{neg:No chest pain}, {neg:no shortness of breath}. Blood pressure is {num:one hundred and forty two over eighty eight}."
+  - "Start {med:amoxicillin} {num:five hundred milligrams} three times daily for {num:seven days}. The patient is {neg:not allergic to penicillin}."
+  - "There is mild swelling of the {side:left} ankle. The {side:right} ankle is normal."
+  - "Hemoglobin is {num:eleven point two} grams per deciliter. Repeat the blood count in {num:four weeks}."
+  - "Stop {med:ibuprofen} because of the kidney function. Use {med:acetaminophen} for pain, no more than {num:three grams} per day."
+public:
+  - "Increase {med:lisinopril} from {num:ten milligrams} to {num:twenty milligrams} once daily and check potassium in {num:two weeks}."
+  - "The patient {neg:does not take} {med:warfarin}. She takes {med:apixaban} {num:five milligrams} twice daily for atrial fibrillation."
+  - "Temperature {num:thirty eight point four} degrees, heart rate {num:one hundred and twelve} beats per minute, oxygen saturation {num:ninety three percent} on room air."
+  - "Pain in the {side:right} lower abdomen since yesterday evening. {neg:No vomiting} and {neg:no diarrhea}."
+  - "Prescribe {med:levothyroxine} {num:seventy five micrograms} every morning before breakfast. Repeat the thyroid test in {num:six weeks}."
+  - "The chest x-ray shows a small opacity in the {side:left} lower lobe. There is {neg:no pleural effusion}."
+  - "Creatinine has risen from {num:zero point nine} to {num:one point six} milligrams per deciliter. Hold {med:ramipril} and {med:furosemide} until the next visit."
+  - "Known allergy to {med:penicillin} with a skin rash. Treat with {med:azithromycin} {num:five hundred milligrams} daily for {num:three days}."
+  - "Insulin {med:glargine} {num:eighteen units} at bedtime. Fasting glucose this week was between {num:one hundred and ten} and {num:one hundred and thirty five}."
+  - "The patient has {neg:never smoked} and {neg:does not drink} alcohol. Her father had a heart attack at the age of {num:fifty two}."
+  - "Reduce {med:prednisone} from {num:forty milligrams} to {num:thirty milligrams} for {num:five days}, then to {num:twenty milligrams} for another {num:five days}."
+  - "Weakness of the {side:left} arm began at {num:nine} this morning. Speech is normal and there is {neg:no facial droop}."
+  - "Start {med:atorvastatin} {num:forty milligrams} in the evening. The {med:simvastatin} should be stopped today."
+  - "Blood pressure at home is around {num:one hundred and twenty five over seventy five}. Continue {med:amlodipine} {num:five milligrams} and {neg:do not add} {med:hydrochlorothiazide}."
+  - "Give {med:ceftriaxone} {num:one gram} intravenously now, and repeat it after {num:twenty four hours}."
+  - "The biopsy was taken from the {side:right} breast. The result was benign, with {neg:no malignant cells}."
+  - "Platelets are {num:eighty five thousand}. Avoid {med:aspirin} and {med:naproxen}, and repeat the test in {num:three days}."
+  - "She stopped {med:sertraline} by herself {num:two months} ago. She has {neg:no suicidal thoughts}. Restart at {num:twenty five milligrams} daily."
+  - "Child aged {num:six years}, weight {num:twenty one kilograms}. Give {med:ibuprofen} {num:two hundred milligrams} every {num:eight hours} if there is fever."
+  - "Post-operative day {num:three} after replacement of the {side:left} hip. The wound is dry, with {neg:no sign of infection}. Continue {med:enoxaparin} {num:forty milligrams} once daily for {num:twenty eight days}."
+  # Longer dictations, close to a whole note.
+  - "This is a {num:sixty seven} year old man with heart failure who comes for a routine visit. He sleeps with one pillow and has {neg:no swelling of the legs}. His weight is {num:eighty two kilograms}, which is {num:three kilograms} less than last month. Blood pressure is {num:one hundred and eighteen over seventy}. The lungs are clear. Continue {med:bisoprolol} {num:two point five milligrams} once daily and {med:spironolactone} {num:twenty five milligrams} once daily. Reduce {med:furosemide} to {num:twenty milligrams}. Next visit in {num:three months}."
+  - "The patient is a {num:thirty four} year old woman with asthma. Over the last {num:ten days} she has used {med:salbutamol} almost every night. She has {neg:no fever} and {neg:no chest pain}. There is wheezing on both sides, more on the {side:right}. Peak flow is {num:three hundred and ten}. Start {med:budesonide} with {med:formoterol}, {num:two puffs} twice daily, and {med:prednisone} {num:forty milligrams} daily for {num:five days}. She should come back at once if the breathing gets worse."

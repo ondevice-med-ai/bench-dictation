@@ -1,0 +1,25 @@
+[project]
+name = "bench-dictation"
+version = "0"
+description = "Benchmark: how well local speech recognition writes down medical dictation"
+requires-python = ">=3.12"
+# Only what is needed to run and validate. The packages of a candidate are added with `uv run --with`.
+dependencies = ["ondevice-bench"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+ondevice-bench = { git = "https://github.com/ondevice-med-ai/methodology", tag = "v0.2.0" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

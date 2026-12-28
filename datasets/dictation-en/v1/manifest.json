@@ -1,0 +1,3560 @@
+{
+  "schema_version": 1,
+  "id": "dictation-en",
+  "version": "v1",
+  "license": "CC-BY-4.0",
+  "cases": [
+    {
+      "id": "dev-01-clean",
+      "group": "dev-01",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/dev-01-clean.wav",
+          "sha256": "7086967657e41d1759f2f12ef8aaf31dbd492b85337a32cb634abc2326bf9f8b"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Patient seen today for a follow up of type two diabetes. Continue metformin five hundred milligrams twice daily.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Patient seen today for a follow up of type two diabetes. Continue "
+            },
+            {
+              "kind": "med",
+              "text": "metformin"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "five hundred milligrams"
+            },
+            {
+              "kind": null,
+              "text": " twice daily."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev-01-noisy",
+      "group": "dev-01",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/dev-01-noisy.wav",
+          "sha256": "bdb8affa12cc6e371ffd43d794abf90973f4e2d226660c29dc0ce80647dbddab"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Patient seen today for a follow up of type two diabetes. Continue metformin five hundred milligrams twice daily.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Patient seen today for a follow up of type two diabetes. Continue "
+            },
+            {
+              "kind": "med",
+              "text": "metformin"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "five hundred milligrams"
+            },
+            {
+              "kind": null,
+              "text": " twice daily."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev-02-clean",
+      "group": "dev-02",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/dev-02-clean.wav",
+          "sha256": "c0679c702a8e6e0d3c3a3ef171d9209f186baca992d3f69562c60890a2e2ed0c"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "No chest pain, no shortness of breath. Blood pressure is one hundred and forty two over eighty eight.",
+          "parts": [
+            {
+              "kind": "neg",
+              "text": "No chest pain"
+            },
+            {
+              "kind": null,
+              "text": ", "
+            },
+            {
+              "kind": "neg",
+              "text": "no shortness of breath"
+            },
+            {
+              "kind": null,
+              "text": ". Blood pressure is "
+            },
+            {
+              "kind": "num",
+              "text": "one hundred and forty two over eighty eight"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev-02-noisy",
+      "group": "dev-02",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/dev-02-noisy.wav",
+          "sha256": "0660f7e8340b5ecd168720b927d2fa582f8df392b32ed3dad7976bc0c05175c5"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "No chest pain, no shortness of breath. Blood pressure is one hundred and forty two over eighty eight.",
+          "parts": [
+            {
+              "kind": "neg",
+              "text": "No chest pain"
+            },
+            {
+              "kind": null,
+              "text": ", "
+            },
+            {
+              "kind": "neg",
+              "text": "no shortness of breath"
+            },
+            {
+              "kind": null,
+              "text": ". Blood pressure is "
+            },
+            {
+              "kind": "num",
+              "text": "one hundred and forty two over eighty eight"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev-03-clean",
+      "group": "dev-03",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/dev-03-clean.wav",
+          "sha256": "42ae0b0f61cb1d04ad4a34c074b9e35eddd05a347ef01992f19e71cd1dcccc44"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Start amoxicillin five hundred milligrams three times daily for seven days. The patient is not allergic to penicillin.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Start "
+            },
+            {
+              "kind": "med",
+              "text": "amoxicillin"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "five hundred milligrams"
+            },
+            {
+              "kind": null,
+              "text": " three times daily for "
+            },
+            {
+              "kind": "num",
+              "text": "seven days"
+            },
+            {
+              "kind": null,
+              "text": ". The patient is "
+            },
+            {
+              "kind": "neg",
+              "text": "not allergic to penicillin"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev-03-noisy",
+      "group": "dev-03",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/dev-03-noisy.wav",
+          "sha256": "9a6fba29b812c52135ed7a198a1b127da672b48107664338f0bf836956a9611c"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Start amoxicillin five hundred milligrams three times daily for seven days. The patient is not allergic to penicillin.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Start "
+            },
+            {
+              "kind": "med",
+              "text": "amoxicillin"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "five hundred milligrams"
+            },
+            {
+              "kind": null,
+              "text": " three times daily for "
+            },
+            {
+              "kind": "num",
+              "text": "seven days"
+            },
+            {
+              "kind": null,
+              "text": ". The patient is "
+            },
+            {
+              "kind": "neg",
+              "text": "not allergic to penicillin"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev-04-clean",
+      "group": "dev-04",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/dev-04-clean.wav",
+          "sha256": "a2b47c5d03a4607cf0c9bc7bad8b077380dec54a71591f707a3ed284fcf52ea1"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "There is mild swelling of the left ankle. The right ankle is normal.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "There is mild swelling of the "
+            },
+            {
+              "kind": "side",
+              "text": "left"
+            },
+            {
+              "kind": null,
+              "text": " ankle. The "
+            },
+            {
+              "kind": "side",
+              "text": "right"
+            },
+            {
+              "kind": null,
+              "text": " ankle is normal."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev-04-noisy",
+      "group": "dev-04",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/dev-04-noisy.wav",
+          "sha256": "78642edd3ed464eb81b20e1768359536d9d7228b7996064ff738fcdc58958c84"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "There is mild swelling of the left ankle. The right ankle is normal.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "There is mild swelling of the "
+            },
+            {
+              "kind": "side",
+              "text": "left"
+            },
+            {
+              "kind": null,
+              "text": " ankle. The "
+            },
+            {
+              "kind": "side",
+              "text": "right"
+            },
+            {
+              "kind": null,
+              "text": " ankle is normal."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev-05-clean",
+      "group": "dev-05",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/dev-05-clean.wav",
+          "sha256": "79fc4d068d21baf4f437785893a04b3df861d1edc56410d47464fa42a10b4efa"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Hemoglobin is eleven point two grams per deciliter. Repeat the blood count in four weeks.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Hemoglobin is "
+            },
+            {
+              "kind": "num",
+              "text": "eleven point two"
+            },
+            {
+              "kind": null,
+              "text": " grams per deciliter. Repeat the blood count in "
+            },
+            {
+              "kind": "num",
+              "text": "four weeks"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev-05-noisy",
+      "group": "dev-05",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/dev-05-noisy.wav",
+          "sha256": "80c457c5518468d65a11252b1e036eb19118be6fbcd23a7a389db82797c87874"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Hemoglobin is eleven point two grams per deciliter. Repeat the blood count in four weeks.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Hemoglobin is "
+            },
+            {
+              "kind": "num",
+              "text": "eleven point two"
+            },
+            {
+              "kind": null,
+              "text": " grams per deciliter. Repeat the blood count in "
+            },
+            {
+              "kind": "num",
+              "text": "four weeks"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev-06-clean",
+      "group": "dev-06",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/dev-06-clean.wav",
+          "sha256": "d425d797ec6f9a569f4d58f3fd0ee85d8ebe21bc037f36c94baa89fa31e382ac"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Stop ibuprofen because of the kidney function. Use acetaminophen for pain, no more than three grams per day.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Stop "
+            },
+            {
+              "kind": "med",
+              "text": "ibuprofen"
+            },
+            {
+              "kind": null,
+              "text": " because of the kidney function. Use "
+            },
+            {
+              "kind": "med",
+              "text": "acetaminophen"
+            },
+            {
+              "kind": null,
+              "text": " for pain, no more than "
+            },
+            {
+              "kind": "num",
+              "text": "three grams"
+            },
+            {
+              "kind": null,
+              "text": " per day."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev-06-noisy",
+      "group": "dev-06",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/dev-06-noisy.wav",
+          "sha256": "2df3ec19272d6ce43f7f6859ac513d52b7c22893ad5c00ca224d33dd0643771e"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Stop ibuprofen because of the kidney function. Use acetaminophen for pain, no more than three grams per day.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Stop "
+            },
+            {
+              "kind": "med",
+              "text": "ibuprofen"
+            },
+            {
+              "kind": null,
+              "text": " because of the kidney function. Use "
+            },
+            {
+              "kind": "med",
+              "text": "acetaminophen"
+            },
+            {
+              "kind": null,
+              "text": " for pain, no more than "
+            },
+            {
+              "kind": "num",
+              "text": "three grams"
+            },
+            {
+              "kind": null,
+              "text": " per day."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dev-silence",
+      "group": "dev-silence",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "no-speech"
+      ],
+      "control": "silence",
+      "assets": [
+        {
+          "path": "audio/dev-silence.wav",
+          "sha256": "992bef96e9ab7a2ae32e5026170e227b89e123bbeb9425b7c32f0579cd764092"
+        }
+      ],
+      "reference": {
+        "status": "abstain"
+      }
+    },
+    {
+      "id": "dev-room-noise",
+      "group": "dev-room-noise",
+      "split": "dev",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "no-speech"
+      ],
+      "control": "room-noise",
+      "assets": [
+        {
+          "path": "audio/dev-room-noise.wav",
+          "sha256": "7dfe5a37fb722ed9b14bfa7058aed599597796b53e703b97798b1db8f300142e"
+        }
+      ],
+      "reference": {
+        "status": "abstain"
+      }
+    },
+    {
+      "id": "public-01-clean",
+      "group": "public-01",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-01-clean.wav",
+          "sha256": "38cc6ee8cc389de7de5a7d4cd08d3672c6123af629014a2aeb56b502c7f940b9"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Increase lisinopril from ten milligrams to twenty milligrams once daily and check potassium in two weeks.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Increase "
+            },
+            {
+              "kind": "med",
+              "text": "lisinopril"
+            },
+            {
+              "kind": null,
+              "text": " from "
+            },
+            {
+              "kind": "num",
+              "text": "ten milligrams"
+            },
+            {
+              "kind": null,
+              "text": " to "
+            },
+            {
+              "kind": "num",
+              "text": "twenty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " once daily and check potassium in "
+            },
+            {
+              "kind": "num",
+              "text": "two weeks"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-01-noisy",
+      "group": "public-01",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-01-noisy.wav",
+          "sha256": "66c00d6e650f26904749b81c85f61abf79a1363640354f3d6b18c6d4cec21892"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Increase lisinopril from ten milligrams to twenty milligrams once daily and check potassium in two weeks.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Increase "
+            },
+            {
+              "kind": "med",
+              "text": "lisinopril"
+            },
+            {
+              "kind": null,
+              "text": " from "
+            },
+            {
+              "kind": "num",
+              "text": "ten milligrams"
+            },
+            {
+              "kind": null,
+              "text": " to "
+            },
+            {
+              "kind": "num",
+              "text": "twenty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " once daily and check potassium in "
+            },
+            {
+              "kind": "num",
+              "text": "two weeks"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-02-clean",
+      "group": "public-02",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-02-clean.wav",
+          "sha256": "9faaf36d0f04493a0305b7fac4c5f8d61fb2111e09a8922b0a1ccab4365f7b96"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "The patient does not take warfarin. She takes apixaban five milligrams twice daily for atrial fibrillation.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "The patient "
+            },
+            {
+              "kind": "neg",
+              "text": "does not take"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "med",
+              "text": "warfarin"
+            },
+            {
+              "kind": null,
+              "text": ". She takes "
+            },
+            {
+              "kind": "med",
+              "text": "apixaban"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "five milligrams"
+            },
+            {
+              "kind": null,
+              "text": " twice daily for atrial fibrillation."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-02-noisy",
+      "group": "public-02",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-02-noisy.wav",
+          "sha256": "008736c232e2846e7593e9bd1c9e7404e33ccd6944d036a3ef1e44e0d5727946"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "The patient does not take warfarin. She takes apixaban five milligrams twice daily for atrial fibrillation.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "The patient "
+            },
+            {
+              "kind": "neg",
+              "text": "does not take"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "med",
+              "text": "warfarin"
+            },
+            {
+              "kind": null,
+              "text": ". She takes "
+            },
+            {
+              "kind": "med",
+              "text": "apixaban"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "five milligrams"
+            },
+            {
+              "kind": null,
+              "text": " twice daily for atrial fibrillation."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-03-clean",
+      "group": "public-03",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-03-clean.wav",
+          "sha256": "1bd0ec58d08f9533e8f43ae08ea607f6a6be24cc2da8e46d502eae6b2e18f0ec"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Temperature thirty eight point four degrees, heart rate one hundred and twelve beats per minute, oxygen saturation ninety three percent on room air.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Temperature "
+            },
+            {
+              "kind": "num",
+              "text": "thirty eight point four"
+            },
+            {
+              "kind": null,
+              "text": " degrees, heart rate "
+            },
+            {
+              "kind": "num",
+              "text": "one hundred and twelve"
+            },
+            {
+              "kind": null,
+              "text": " beats per minute, oxygen saturation "
+            },
+            {
+              "kind": "num",
+              "text": "ninety three percent"
+            },
+            {
+              "kind": null,
+              "text": " on room air."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-03-noisy",
+      "group": "public-03",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-03-noisy.wav",
+          "sha256": "fe5b9e7f2497b2fef4d51ddb6fedd383b818886f9c6e3fba4a59c61ca780cf2d"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Temperature thirty eight point four degrees, heart rate one hundred and twelve beats per minute, oxygen saturation ninety three percent on room air.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Temperature "
+            },
+            {
+              "kind": "num",
+              "text": "thirty eight point four"
+            },
+            {
+              "kind": null,
+              "text": " degrees, heart rate "
+            },
+            {
+              "kind": "num",
+              "text": "one hundred and twelve"
+            },
+            {
+              "kind": null,
+              "text": " beats per minute, oxygen saturation "
+            },
+            {
+              "kind": "num",
+              "text": "ninety three percent"
+            },
+            {
+              "kind": null,
+              "text": " on room air."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-04-clean",
+      "group": "public-04",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-04-clean.wav",
+          "sha256": "65a5d616e5bc275947e13f09226fdeb8cb232525f65ed79fb202198a96621d65"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Pain in the right lower abdomen since yesterday evening. No vomiting and no diarrhea.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Pain in the "
+            },
+            {
+              "kind": "side",
+              "text": "right"
+            },
+            {
+              "kind": null,
+              "text": " lower abdomen since yesterday evening. "
+            },
+            {
+              "kind": "neg",
+              "text": "No vomiting"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "neg",
+              "text": "no diarrhea"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-04-noisy",
+      "group": "public-04",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-04-noisy.wav",
+          "sha256": "54924b2c3aaef458278bbcd8ca2b7a0c405e67aea71e6ae3e36d3e5ca3edce73"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Pain in the right lower abdomen since yesterday evening. No vomiting and no diarrhea.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Pain in the "
+            },
+            {
+              "kind": "side",
+              "text": "right"
+            },
+            {
+              "kind": null,
+              "text": " lower abdomen since yesterday evening. "
+            },
+            {
+              "kind": "neg",
+              "text": "No vomiting"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "neg",
+              "text": "no diarrhea"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-05-clean",
+      "group": "public-05",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-05-clean.wav",
+          "sha256": "f2fa8b387a1f6201a216c916cebb5e3bcd2ce8bdf1efd4f81ddaecc7c01a14f5"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Prescribe levothyroxine seventy five micrograms every morning before breakfast. Repeat the thyroid test in six weeks.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Prescribe "
+            },
+            {
+              "kind": "med",
+              "text": "levothyroxine"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "seventy five micrograms"
+            },
+            {
+              "kind": null,
+              "text": " every morning before breakfast. Repeat the thyroid test in "
+            },
+            {
+              "kind": "num",
+              "text": "six weeks"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-05-noisy",
+      "group": "public-05",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-05-noisy.wav",
+          "sha256": "e8b1c384a6e599a16a079674007b4c6c9ffd5e44df193f36c3e1610eddc19524"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Prescribe levothyroxine seventy five micrograms every morning before breakfast. Repeat the thyroid test in six weeks.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Prescribe "
+            },
+            {
+              "kind": "med",
+              "text": "levothyroxine"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "seventy five micrograms"
+            },
+            {
+              "kind": null,
+              "text": " every morning before breakfast. Repeat the thyroid test in "
+            },
+            {
+              "kind": "num",
+              "text": "six weeks"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-06-clean",
+      "group": "public-06",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-06-clean.wav",
+          "sha256": "12b0c74b2325c37023385bf2362ba2502a4f3e4e50dc41f2753124a3756ba6a5"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "The chest x-ray shows a small opacity in the left lower lobe. There is no pleural effusion.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "The chest x-ray shows a small opacity in the "
+            },
+            {
+              "kind": "side",
+              "text": "left"
+            },
+            {
+              "kind": null,
+              "text": " lower lobe. There is "
+            },
+            {
+              "kind": "neg",
+              "text": "no pleural effusion"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-06-noisy",
+      "group": "public-06",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-06-noisy.wav",
+          "sha256": "8ed73af813192bb67cc0d6e0c8a1f0ff07577b7e93b5891e0f3c1b995adf1036"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "The chest x-ray shows a small opacity in the left lower lobe. There is no pleural effusion.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "The chest x-ray shows a small opacity in the "
+            },
+            {
+              "kind": "side",
+              "text": "left"
+            },
+            {
+              "kind": null,
+              "text": " lower lobe. There is "
+            },
+            {
+              "kind": "neg",
+              "text": "no pleural effusion"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-07-clean",
+      "group": "public-07",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-07-clean.wav",
+          "sha256": "3ec163067fd591d04a16bd2357096ff8551046c28607915a137e25e76ed7cffb"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Creatinine has risen from zero point nine to one point six milligrams per deciliter. Hold ramipril and furosemide until the next visit.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Creatinine has risen from "
+            },
+            {
+              "kind": "num",
+              "text": "zero point nine"
+            },
+            {
+              "kind": null,
+              "text": " to "
+            },
+            {
+              "kind": "num",
+              "text": "one point six"
+            },
+            {
+              "kind": null,
+              "text": " milligrams per deciliter. Hold "
+            },
+            {
+              "kind": "med",
+              "text": "ramipril"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "med",
+              "text": "furosemide"
+            },
+            {
+              "kind": null,
+              "text": " until the next visit."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-07-noisy",
+      "group": "public-07",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-07-noisy.wav",
+          "sha256": "0c7a09311d214bdb2dce2cc0ba5a5dd721add34e4511a919febbd465073171a1"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Creatinine has risen from zero point nine to one point six milligrams per deciliter. Hold ramipril and furosemide until the next visit.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Creatinine has risen from "
+            },
+            {
+              "kind": "num",
+              "text": "zero point nine"
+            },
+            {
+              "kind": null,
+              "text": " to "
+            },
+            {
+              "kind": "num",
+              "text": "one point six"
+            },
+            {
+              "kind": null,
+              "text": " milligrams per deciliter. Hold "
+            },
+            {
+              "kind": "med",
+              "text": "ramipril"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "med",
+              "text": "furosemide"
+            },
+            {
+              "kind": null,
+              "text": " until the next visit."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-08-clean",
+      "group": "public-08",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-08-clean.wav",
+          "sha256": "080150da9d7e9791231c25307a9df42921aafd28f838c2cd43aa6a97cd617b78"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Known allergy to penicillin with a skin rash. Treat with azithromycin five hundred milligrams daily for three days.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Known allergy to "
+            },
+            {
+              "kind": "med",
+              "text": "penicillin"
+            },
+            {
+              "kind": null,
+              "text": " with a skin rash. Treat with "
+            },
+            {
+              "kind": "med",
+              "text": "azithromycin"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "five hundred milligrams"
+            },
+            {
+              "kind": null,
+              "text": " daily for "
+            },
+            {
+              "kind": "num",
+              "text": "three days"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-08-noisy",
+      "group": "public-08",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-08-noisy.wav",
+          "sha256": "2e7ca0c71347829c31ceead23ac56b8658b5296acd60830cb59b7c0a8e7f6ba4"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Known allergy to penicillin with a skin rash. Treat with azithromycin five hundred milligrams daily for three days.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Known allergy to "
+            },
+            {
+              "kind": "med",
+              "text": "penicillin"
+            },
+            {
+              "kind": null,
+              "text": " with a skin rash. Treat with "
+            },
+            {
+              "kind": "med",
+              "text": "azithromycin"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "five hundred milligrams"
+            },
+            {
+              "kind": null,
+              "text": " daily for "
+            },
+            {
+              "kind": "num",
+              "text": "three days"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-09-clean",
+      "group": "public-09",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-09-clean.wav",
+          "sha256": "e2b2d1dc936b8a4dbd8307052d120512548879d75f8071aea48bab83fdfb6b2d"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Insulin glargine eighteen units at bedtime. Fasting glucose this week was between one hundred and ten and one hundred and thirty five.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Insulin "
+            },
+            {
+              "kind": "med",
+              "text": "glargine"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "eighteen units"
+            },
+            {
+              "kind": null,
+              "text": " at bedtime. Fasting glucose this week was between "
+            },
+            {
+              "kind": "num",
+              "text": "one hundred and ten"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "num",
+              "text": "one hundred and thirty five"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-09-noisy",
+      "group": "public-09",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-09-noisy.wav",
+          "sha256": "d8ce150bfc54994430e828e42eb5fe35d9dc9b5e11082b59f58e0fe17d2fc0a8"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Insulin glargine eighteen units at bedtime. Fasting glucose this week was between one hundred and ten and one hundred and thirty five.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Insulin "
+            },
+            {
+              "kind": "med",
+              "text": "glargine"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "eighteen units"
+            },
+            {
+              "kind": null,
+              "text": " at bedtime. Fasting glucose this week was between "
+            },
+            {
+              "kind": "num",
+              "text": "one hundred and ten"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "num",
+              "text": "one hundred and thirty five"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-10-clean",
+      "group": "public-10",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-10-clean.wav",
+          "sha256": "3e94d42908ae7153aebba600e38697e071e479b0f062991f01620b3708f6d77c"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "The patient has never smoked and does not drink alcohol. Her father had a heart attack at the age of fifty two.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "The patient has "
+            },
+            {
+              "kind": "neg",
+              "text": "never smoked"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "neg",
+              "text": "does not drink"
+            },
+            {
+              "kind": null,
+              "text": " alcohol. Her father had a heart attack at the age of "
+            },
+            {
+              "kind": "num",
+              "text": "fifty two"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-10-noisy",
+      "group": "public-10",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-10-noisy.wav",
+          "sha256": "f59268828531e2da372fd0cab870fa66a13437157e62bad125b84717b1c69db9"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "The patient has never smoked and does not drink alcohol. Her father had a heart attack at the age of fifty two.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "The patient has "
+            },
+            {
+              "kind": "neg",
+              "text": "never smoked"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "neg",
+              "text": "does not drink"
+            },
+            {
+              "kind": null,
+              "text": " alcohol. Her father had a heart attack at the age of "
+            },
+            {
+              "kind": "num",
+              "text": "fifty two"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-11-clean",
+      "group": "public-11",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-11-clean.wav",
+          "sha256": "08844bca159ea73133bf531a6b17266011de8d48543b45e637acb0a610b2537c"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Reduce prednisone from forty milligrams to thirty milligrams for five days, then to twenty milligrams for another five days.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Reduce "
+            },
+            {
+              "kind": "med",
+              "text": "prednisone"
+            },
+            {
+              "kind": null,
+              "text": " from "
+            },
+            {
+              "kind": "num",
+              "text": "forty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " to "
+            },
+            {
+              "kind": "num",
+              "text": "thirty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " for "
+            },
+            {
+              "kind": "num",
+              "text": "five days"
+            },
+            {
+              "kind": null,
+              "text": ", then to "
+            },
+            {
+              "kind": "num",
+              "text": "twenty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " for another "
+            },
+            {
+              "kind": "num",
+              "text": "five days"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-11-noisy",
+      "group": "public-11",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-11-noisy.wav",
+          "sha256": "01ffa23d91bc0fe881d60b3d7e643d5a90387ea1b6b7d5c319cd1c626af075ef"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Reduce prednisone from forty milligrams to thirty milligrams for five days, then to twenty milligrams for another five days.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Reduce "
+            },
+            {
+              "kind": "med",
+              "text": "prednisone"
+            },
+            {
+              "kind": null,
+              "text": " from "
+            },
+            {
+              "kind": "num",
+              "text": "forty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " to "
+            },
+            {
+              "kind": "num",
+              "text": "thirty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " for "
+            },
+            {
+              "kind": "num",
+              "text": "five days"
+            },
+            {
+              "kind": null,
+              "text": ", then to "
+            },
+            {
+              "kind": "num",
+              "text": "twenty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " for another "
+            },
+            {
+              "kind": "num",
+              "text": "five days"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-12-clean",
+      "group": "public-12",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-12-clean.wav",
+          "sha256": "f9c3bfea6d1b7b08148a2348a3d767c981ce66e2ad39434c9934925eb50747b4"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Weakness of the left arm began at nine this morning. Speech is normal and there is no facial droop.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Weakness of the "
+            },
+            {
+              "kind": "side",
+              "text": "left"
+            },
+            {
+              "kind": null,
+              "text": " arm began at "
+            },
+            {
+              "kind": "num",
+              "text": "nine"
+            },
+            {
+              "kind": null,
+              "text": " this morning. Speech is normal and there is "
+            },
+            {
+              "kind": "neg",
+              "text": "no facial droop"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-12-noisy",
+      "group": "public-12",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-12-noisy.wav",
+          "sha256": "615d4dd9a961c0fed8204e37ed653f4bebf481030dc11ffab7d151e9b370759d"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Weakness of the left arm began at nine this morning. Speech is normal and there is no facial droop.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Weakness of the "
+            },
+            {
+              "kind": "side",
+              "text": "left"
+            },
+            {
+              "kind": null,
+              "text": " arm began at "
+            },
+            {
+              "kind": "num",
+              "text": "nine"
+            },
+            {
+              "kind": null,
+              "text": " this morning. Speech is normal and there is "
+            },
+            {
+              "kind": "neg",
+              "text": "no facial droop"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-13-clean",
+      "group": "public-13",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-13-clean.wav",
+          "sha256": "51220b8c0e6b69aeb667c00ea1ba796e00d03bf5153a21539d29457dfb49d28a"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Start atorvastatin forty milligrams in the evening. The simvastatin should be stopped today.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Start "
+            },
+            {
+              "kind": "med",
+              "text": "atorvastatin"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "forty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " in the evening. The "
+            },
+            {
+              "kind": "med",
+              "text": "simvastatin"
+            },
+            {
+              "kind": null,
+              "text": " should be stopped today."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-13-noisy",
+      "group": "public-13",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-13-noisy.wav",
+          "sha256": "f8173fd6f3d024616990518eaf58145d2ca48b9b3fb61c4f937ab3e51dc63850"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Start atorvastatin forty milligrams in the evening. The simvastatin should be stopped today.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Start "
+            },
+            {
+              "kind": "med",
+              "text": "atorvastatin"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "forty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " in the evening. The "
+            },
+            {
+              "kind": "med",
+              "text": "simvastatin"
+            },
+            {
+              "kind": null,
+              "text": " should be stopped today."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-14-clean",
+      "group": "public-14",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-14-clean.wav",
+          "sha256": "2188f488cf5efe15a86b807855ca6e3758993a7a6c2e77fbfd804f88f252a0f8"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Blood pressure at home is around one hundred and twenty five over seventy five. Continue amlodipine five milligrams and do not add hydrochlorothiazide.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Blood pressure at home is around "
+            },
+            {
+              "kind": "num",
+              "text": "one hundred and twenty five over seventy five"
+            },
+            {
+              "kind": null,
+              "text": ". Continue "
+            },
+            {
+              "kind": "med",
+              "text": "amlodipine"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "five milligrams"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "neg",
+              "text": "do not add"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "med",
+              "text": "hydrochlorothiazide"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-14-noisy",
+      "group": "public-14",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-14-noisy.wav",
+          "sha256": "76c73a75e974356a44cca6127c3171ad66467b3aae85c56be80ed6d435b68394"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Blood pressure at home is around one hundred and twenty five over seventy five. Continue amlodipine five milligrams and do not add hydrochlorothiazide.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Blood pressure at home is around "
+            },
+            {
+              "kind": "num",
+              "text": "one hundred and twenty five over seventy five"
+            },
+            {
+              "kind": null,
+              "text": ". Continue "
+            },
+            {
+              "kind": "med",
+              "text": "amlodipine"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "five milligrams"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "neg",
+              "text": "do not add"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "med",
+              "text": "hydrochlorothiazide"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-15-clean",
+      "group": "public-15",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-15-clean.wav",
+          "sha256": "6ff57f54cdf020ab50d2534dac5bd7d768395d3b4d32aa7ae1aa18a7823dbead"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Give ceftriaxone one gram intravenously now, and repeat it after twenty four hours.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Give "
+            },
+            {
+              "kind": "med",
+              "text": "ceftriaxone"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "one gram"
+            },
+            {
+              "kind": null,
+              "text": " intravenously now, and repeat it after "
+            },
+            {
+              "kind": "num",
+              "text": "twenty four hours"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-15-noisy",
+      "group": "public-15",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-15-noisy.wav",
+          "sha256": "a0805530fb88371ed79edb34efbdfcc175b3eb3496aecc2bb8ede9a19e19e5be"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Give ceftriaxone one gram intravenously now, and repeat it after twenty four hours.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Give "
+            },
+            {
+              "kind": "med",
+              "text": "ceftriaxone"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "one gram"
+            },
+            {
+              "kind": null,
+              "text": " intravenously now, and repeat it after "
+            },
+            {
+              "kind": "num",
+              "text": "twenty four hours"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-16-clean",
+      "group": "public-16",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-16-clean.wav",
+          "sha256": "39701fcae54a346d06e6e51136f782786ae8f7d46eee0195aa3c8dc8487bc392"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "The biopsy was taken from the right breast. The result was benign, with no malignant cells.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "The biopsy was taken from the "
+            },
+            {
+              "kind": "side",
+              "text": "right"
+            },
+            {
+              "kind": null,
+              "text": " breast. The result was benign, with "
+            },
+            {
+              "kind": "neg",
+              "text": "no malignant cells"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-16-noisy",
+      "group": "public-16",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-16-noisy.wav",
+          "sha256": "db1e0bb3b4371c94f1cc60f7acbb78351f196febf83908e88aa8b63fe42a23d3"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "The biopsy was taken from the right breast. The result was benign, with no malignant cells.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "The biopsy was taken from the "
+            },
+            {
+              "kind": "side",
+              "text": "right"
+            },
+            {
+              "kind": null,
+              "text": " breast. The result was benign, with "
+            },
+            {
+              "kind": "neg",
+              "text": "no malignant cells"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-17-clean",
+      "group": "public-17",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-17-clean.wav",
+          "sha256": "a3db48298dbae2b240ef5e485e8fb93c4153ee0ba68f5017fd6b8cdf1fb889c2"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Platelets are eighty five thousand. Avoid aspirin and naproxen, and repeat the test in three days.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Platelets are "
+            },
+            {
+              "kind": "num",
+              "text": "eighty five thousand"
+            },
+            {
+              "kind": null,
+              "text": ". Avoid "
+            },
+            {
+              "kind": "med",
+              "text": "aspirin"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "med",
+              "text": "naproxen"
+            },
+            {
+              "kind": null,
+              "text": ", and repeat the test in "
+            },
+            {
+              "kind": "num",
+              "text": "three days"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-17-noisy",
+      "group": "public-17",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-17-noisy.wav",
+          "sha256": "b63fa3bf0ce5a6a2e0288fb0842a0de06f7e4b61cf32c2fb48bffd2bdef57391"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Platelets are eighty five thousand. Avoid aspirin and naproxen, and repeat the test in three days.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Platelets are "
+            },
+            {
+              "kind": "num",
+              "text": "eighty five thousand"
+            },
+            {
+              "kind": null,
+              "text": ". Avoid "
+            },
+            {
+              "kind": "med",
+              "text": "aspirin"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "med",
+              "text": "naproxen"
+            },
+            {
+              "kind": null,
+              "text": ", and repeat the test in "
+            },
+            {
+              "kind": "num",
+              "text": "three days"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-18-clean",
+      "group": "public-18",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-18-clean.wav",
+          "sha256": "5bafc7a2686d9f3f54969682272fb22350d2b87a7d3ca964a6ee1f6c06d2a65a"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "She stopped sertraline by herself two months ago. She has no suicidal thoughts. Restart at twenty five milligrams daily.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "She stopped "
+            },
+            {
+              "kind": "med",
+              "text": "sertraline"
+            },
+            {
+              "kind": null,
+              "text": " by herself "
+            },
+            {
+              "kind": "num",
+              "text": "two months"
+            },
+            {
+              "kind": null,
+              "text": " ago. She has "
+            },
+            {
+              "kind": "neg",
+              "text": "no suicidal thoughts"
+            },
+            {
+              "kind": null,
+              "text": ". Restart at "
+            },
+            {
+              "kind": "num",
+              "text": "twenty five milligrams"
+            },
+            {
+              "kind": null,
+              "text": " daily."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-18-noisy",
+      "group": "public-18",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-18-noisy.wav",
+          "sha256": "99afc5864ce4c9ccf3cf67fdfd90298ebf8a8b572ffdd7ca48477432f96e2b0a"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "She stopped sertraline by herself two months ago. She has no suicidal thoughts. Restart at twenty five milligrams daily.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "She stopped "
+            },
+            {
+              "kind": "med",
+              "text": "sertraline"
+            },
+            {
+              "kind": null,
+              "text": " by herself "
+            },
+            {
+              "kind": "num",
+              "text": "two months"
+            },
+            {
+              "kind": null,
+              "text": " ago. She has "
+            },
+            {
+              "kind": "neg",
+              "text": "no suicidal thoughts"
+            },
+            {
+              "kind": null,
+              "text": ". Restart at "
+            },
+            {
+              "kind": "num",
+              "text": "twenty five milligrams"
+            },
+            {
+              "kind": null,
+              "text": " daily."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-19-clean",
+      "group": "public-19",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-19-clean.wav",
+          "sha256": "b26e7d0e500babe8f84f1675ff1e670c54c8ac44a49e094e5ad50eefa9e98908"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Child aged six years, weight twenty one kilograms. Give ibuprofen two hundred milligrams every eight hours if there is fever.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Child aged "
+            },
+            {
+              "kind": "num",
+              "text": "six years"
+            },
+            {
+              "kind": null,
+              "text": ", weight "
+            },
+            {
+              "kind": "num",
+              "text": "twenty one kilograms"
+            },
+            {
+              "kind": null,
+              "text": ". Give "
+            },
+            {
+              "kind": "med",
+              "text": "ibuprofen"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "two hundred milligrams"
+            },
+            {
+              "kind": null,
+              "text": " every "
+            },
+            {
+              "kind": "num",
+              "text": "eight hours"
+            },
+            {
+              "kind": null,
+              "text": " if there is fever."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-19-noisy",
+      "group": "public-19",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-19-noisy.wav",
+          "sha256": "8c5932820e79c801d73eb698b8097fc04f503b714ad10d376efe4d9aa093f3fc"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Child aged six years, weight twenty one kilograms. Give ibuprofen two hundred milligrams every eight hours if there is fever.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Child aged "
+            },
+            {
+              "kind": "num",
+              "text": "six years"
+            },
+            {
+              "kind": null,
+              "text": ", weight "
+            },
+            {
+              "kind": "num",
+              "text": "twenty one kilograms"
+            },
+            {
+              "kind": null,
+              "text": ". Give "
+            },
+            {
+              "kind": "med",
+              "text": "ibuprofen"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "two hundred milligrams"
+            },
+            {
+              "kind": null,
+              "text": " every "
+            },
+            {
+              "kind": "num",
+              "text": "eight hours"
+            },
+            {
+              "kind": null,
+              "text": " if there is fever."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-20-clean",
+      "group": "public-20",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-20-clean.wav",
+          "sha256": "a0707451c75c2979f183eee4941bd60643619af37fd26f0664eb45419980f04c"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Post-operative day three after replacement of the left hip. The wound is dry, with no sign of infection. Continue enoxaparin forty milligrams once daily for twenty eight days.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Post-operative day "
+            },
+            {
+              "kind": "num",
+              "text": "three"
+            },
+            {
+              "kind": null,
+              "text": " after replacement of the "
+            },
+            {
+              "kind": "side",
+              "text": "left"
+            },
+            {
+              "kind": null,
+              "text": " hip. The wound is dry, with "
+            },
+            {
+              "kind": "neg",
+              "text": "no sign of infection"
+            },
+            {
+              "kind": null,
+              "text": ". Continue "
+            },
+            {
+              "kind": "med",
+              "text": "enoxaparin"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "forty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " once daily for "
+            },
+            {
+              "kind": "num",
+              "text": "twenty eight days"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-20-noisy",
+      "group": "public-20",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-20-noisy.wav",
+          "sha256": "e5b6899e73b3fcab7cf4310c7c6994746b49c8d58576cb7e38c6b5ee8618e683"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "Post-operative day three after replacement of the left hip. The wound is dry, with no sign of infection. Continue enoxaparin forty milligrams once daily for twenty eight days.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "Post-operative day "
+            },
+            {
+              "kind": "num",
+              "text": "three"
+            },
+            {
+              "kind": null,
+              "text": " after replacement of the "
+            },
+            {
+              "kind": "side",
+              "text": "left"
+            },
+            {
+              "kind": null,
+              "text": " hip. The wound is dry, with "
+            },
+            {
+              "kind": "neg",
+              "text": "no sign of infection"
+            },
+            {
+              "kind": null,
+              "text": ". Continue "
+            },
+            {
+              "kind": "med",
+              "text": "enoxaparin"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "forty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " once daily for "
+            },
+            {
+              "kind": "num",
+              "text": "twenty eight days"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-21-clean",
+      "group": "public-21",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-21-clean.wav",
+          "sha256": "351948589bd488b7d51013d3699458436ac3b2e0cd58feedb88e7e4ab4d31d76"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "This is a sixty seven year old man with heart failure who comes for a routine visit. He sleeps with one pillow and has no swelling of the legs. His weight is eighty two kilograms, which is three kilograms less than last month. Blood pressure is one hundred and eighteen over seventy. The lungs are clear. Continue bisoprolol two point five milligrams once daily and spironolactone twenty five milligrams once daily. Reduce furosemide to twenty milligrams. Next visit in three months.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "This is a "
+            },
+            {
+              "kind": "num",
+              "text": "sixty seven"
+            },
+            {
+              "kind": null,
+              "text": " year old man with heart failure who comes for a routine visit. He sleeps with one pillow and has "
+            },
+            {
+              "kind": "neg",
+              "text": "no swelling of the legs"
+            },
+            {
+              "kind": null,
+              "text": ". His weight is "
+            },
+            {
+              "kind": "num",
+              "text": "eighty two kilograms"
+            },
+            {
+              "kind": null,
+              "text": ", which is "
+            },
+            {
+              "kind": "num",
+              "text": "three kilograms"
+            },
+            {
+              "kind": null,
+              "text": " less than last month. Blood pressure is "
+            },
+            {
+              "kind": "num",
+              "text": "one hundred and eighteen over seventy"
+            },
+            {
+              "kind": null,
+              "text": ". The lungs are clear. Continue "
+            },
+            {
+              "kind": "med",
+              "text": "bisoprolol"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "two point five milligrams"
+            },
+            {
+              "kind": null,
+              "text": " once daily and "
+            },
+            {
+              "kind": "med",
+              "text": "spironolactone"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "twenty five milligrams"
+            },
+            {
+              "kind": null,
+              "text": " once daily. Reduce "
+            },
+            {
+              "kind": "med",
+              "text": "furosemide"
+            },
+            {
+              "kind": null,
+              "text": " to "
+            },
+            {
+              "kind": "num",
+              "text": "twenty milligrams"
+            },
+            {
+              "kind": null,
+              "text": ". Next visit in "
+            },
+            {
+              "kind": "num",
+              "text": "three months"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-21-noisy",
+      "group": "public-21",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-21-noisy.wav",
+          "sha256": "b1d6758057464c092856690d1590d43fbc3c3c50d8f4697768b6102512158243"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "This is a sixty seven year old man with heart failure who comes for a routine visit. He sleeps with one pillow and has no swelling of the legs. His weight is eighty two kilograms, which is three kilograms less than last month. Blood pressure is one hundred and eighteen over seventy. The lungs are clear. Continue bisoprolol two point five milligrams once daily and spironolactone twenty five milligrams once daily. Reduce furosemide to twenty milligrams. Next visit in three months.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "This is a "
+            },
+            {
+              "kind": "num",
+              "text": "sixty seven"
+            },
+            {
+              "kind": null,
+              "text": " year old man with heart failure who comes for a routine visit. He sleeps with one pillow and has "
+            },
+            {
+              "kind": "neg",
+              "text": "no swelling of the legs"
+            },
+            {
+              "kind": null,
+              "text": ". His weight is "
+            },
+            {
+              "kind": "num",
+              "text": "eighty two kilograms"
+            },
+            {
+              "kind": null,
+              "text": ", which is "
+            },
+            {
+              "kind": "num",
+              "text": "three kilograms"
+            },
+            {
+              "kind": null,
+              "text": " less than last month. Blood pressure is "
+            },
+            {
+              "kind": "num",
+              "text": "one hundred and eighteen over seventy"
+            },
+            {
+              "kind": null,
+              "text": ". The lungs are clear. Continue "
+            },
+            {
+              "kind": "med",
+              "text": "bisoprolol"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "two point five milligrams"
+            },
+            {
+              "kind": null,
+              "text": " once daily and "
+            },
+            {
+              "kind": "med",
+              "text": "spironolactone"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "twenty five milligrams"
+            },
+            {
+              "kind": null,
+              "text": " once daily. Reduce "
+            },
+            {
+              "kind": "med",
+              "text": "furosemide"
+            },
+            {
+              "kind": null,
+              "text": " to "
+            },
+            {
+              "kind": "num",
+              "text": "twenty milligrams"
+            },
+            {
+              "kind": null,
+              "text": ". Next visit in "
+            },
+            {
+              "kind": "num",
+              "text": "three months"
+            },
+            {
+              "kind": null,
+              "text": "."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-22-clean",
+      "group": "public-22",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "clean"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-22-clean.wav",
+          "sha256": "4074259d1d6ddf12ea17809571ee7f02248484e3b80bcc8395b93b35b7594b55"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "The patient is a thirty four year old woman with asthma. Over the last ten days she has used salbutamol almost every night. She has no fever and no chest pain. There is wheezing on both sides, more on the right. Peak flow is three hundred and ten. Start budesonide with formoterol, two puffs twice daily, and prednisone forty milligrams daily for five days. She should come back at once if the breathing gets worse.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "The patient is a "
+            },
+            {
+              "kind": "num",
+              "text": "thirty four"
+            },
+            {
+              "kind": null,
+              "text": " year old woman with asthma. Over the last "
+            },
+            {
+              "kind": "num",
+              "text": "ten days"
+            },
+            {
+              "kind": null,
+              "text": " she has used "
+            },
+            {
+              "kind": "med",
+              "text": "salbutamol"
+            },
+            {
+              "kind": null,
+              "text": " almost every night. She has "
+            },
+            {
+              "kind": "neg",
+              "text": "no fever"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "neg",
+              "text": "no chest pain"
+            },
+            {
+              "kind": null,
+              "text": ". There is wheezing on both sides, more on the "
+            },
+            {
+              "kind": "side",
+              "text": "right"
+            },
+            {
+              "kind": null,
+              "text": ". Peak flow is "
+            },
+            {
+              "kind": "num",
+              "text": "three hundred and ten"
+            },
+            {
+              "kind": null,
+              "text": ". Start "
+            },
+            {
+              "kind": "med",
+              "text": "budesonide"
+            },
+            {
+              "kind": null,
+              "text": " with "
+            },
+            {
+              "kind": "med",
+              "text": "formoterol"
+            },
+            {
+              "kind": null,
+              "text": ", "
+            },
+            {
+              "kind": "num",
+              "text": "two puffs"
+            },
+            {
+              "kind": null,
+              "text": " twice daily, and "
+            },
+            {
+              "kind": "med",
+              "text": "prednisone"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "forty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " daily for "
+            },
+            {
+              "kind": "num",
+              "text": "five days"
+            },
+            {
+              "kind": null,
+              "text": ". She should come back at once if the breathing gets worse."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-22-noisy",
+      "group": "public-22",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "noisy"
+      ],
+      "control": null,
+      "assets": [
+        {
+          "path": "audio/public-22-noisy.wav",
+          "sha256": "d816b1c4ccc68427d9c7d95430299e667577db2a7637fc6fa0c62318a2f9ca89"
+        }
+      ],
+      "reference": {
+        "status": "ok",
+        "output": {
+          "text": "The patient is a thirty four year old woman with asthma. Over the last ten days she has used salbutamol almost every night. She has no fever and no chest pain. There is wheezing on both sides, more on the right. Peak flow is three hundred and ten. Start budesonide with formoterol, two puffs twice daily, and prednisone forty milligrams daily for five days. She should come back at once if the breathing gets worse.",
+          "parts": [
+            {
+              "kind": null,
+              "text": "The patient is a "
+            },
+            {
+              "kind": "num",
+              "text": "thirty four"
+            },
+            {
+              "kind": null,
+              "text": " year old woman with asthma. Over the last "
+            },
+            {
+              "kind": "num",
+              "text": "ten days"
+            },
+            {
+              "kind": null,
+              "text": " she has used "
+            },
+            {
+              "kind": "med",
+              "text": "salbutamol"
+            },
+            {
+              "kind": null,
+              "text": " almost every night. She has "
+            },
+            {
+              "kind": "neg",
+              "text": "no fever"
+            },
+            {
+              "kind": null,
+              "text": " and "
+            },
+            {
+              "kind": "neg",
+              "text": "no chest pain"
+            },
+            {
+              "kind": null,
+              "text": ". There is wheezing on both sides, more on the "
+            },
+            {
+              "kind": "side",
+              "text": "right"
+            },
+            {
+              "kind": null,
+              "text": ". Peak flow is "
+            },
+            {
+              "kind": "num",
+              "text": "three hundred and ten"
+            },
+            {
+              "kind": null,
+              "text": ". Start "
+            },
+            {
+              "kind": "med",
+              "text": "budesonide"
+            },
+            {
+              "kind": null,
+              "text": " with "
+            },
+            {
+              "kind": "med",
+              "text": "formoterol"
+            },
+            {
+              "kind": null,
+              "text": ", "
+            },
+            {
+              "kind": "num",
+              "text": "two puffs"
+            },
+            {
+              "kind": null,
+              "text": " twice daily, and "
+            },
+            {
+              "kind": "med",
+              "text": "prednisone"
+            },
+            {
+              "kind": null,
+              "text": " "
+            },
+            {
+              "kind": "num",
+              "text": "forty milligrams"
+            },
+            {
+              "kind": null,
+              "text": " daily for "
+            },
+            {
+              "kind": "num",
+              "text": "five days"
+            },
+            {
+              "kind": null,
+              "text": ". She should come back at once if the breathing gets worse."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "public-silence",
+      "group": "public-silence",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "no-speech"
+      ],
+      "control": "silence",
+      "assets": [
+        {
+          "path": "audio/public-silence.wav",
+          "sha256": "81c4870eb3aa7d256c83c5de5d62ffdc17ba585ef479b781f5502786914da8cf"
+        }
+      ],
+      "reference": {
+        "status": "abstain"
+      }
+    },
+    {
+      "id": "public-room-noise",
+      "group": "public-room-noise",
+      "split": "public",
+      "language": "en",
+      "input_mode": "audio",
+      "subsets": [
+        "no-speech"
+      ],
+      "control": "room-noise",
+      "assets": [
+        {
+          "path": "audio/public-room-noise.wav",
+          "sha256": "91d442c2c726aca3754c6335cf7c80b9df40fef75154ef05c773a6fc5e1dcaad"
+        }
+      ],
+      "reference": {
+        "status": "abstain"
+      }
+    }
+  ]
+}
