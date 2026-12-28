@@ -8,7 +8,7 @@ ROOT = Path(__file__).parents[1]
 sys.path.insert(0, str(ROOT / "scorer"))
 
 from normalise import normalise  # noqa: E402
-from score import score  # noqa: E402
+from score import check, score  # noqa: E402
 
 PARTS = [
     {"kind": None, "text": "Continue "},
@@ -26,7 +26,8 @@ PARTS = [
 def result(text, status="ok"):
     output = {"text": text} if status == "ok" else None
     reference = {"status": "ok", "output": {"text": "".join(p["text"] for p in PARTS), "parts": PARTS}}
-    return score([{"case": {"reference": reference}, "prediction": {"status": status, "output": output}}])
+    case = {"reference": reference, "subsets": ["plain", "clean"]}
+    return score([{"case": case, "prediction": {"status": status, "output": output}}])
 
 
 @pytest.mark.parametrize(
@@ -45,6 +46,8 @@ def result(text, status="ok"):
         ("does not take", "doesn't take"),
         ("twenty-four hours", "24 hours"),
         ("chest x-ray", "Chest X ray"),
+        ("one hundred and seventy one centimeters", "171 cm"),
+        ("the last I N R was", "Ah, the last INR was"),
     ],
 )
 def test_same_words(spoken, written):
@@ -65,7 +68,7 @@ def test_numbers_in_a_row_are_not_added():
 
 def test_perfect_transcript_in_another_style():
     metrics = result("continue Metformin 500 mg. there is no chest pain on the left side")
-    assert set(metrics.values()) == {0}
+    assert set(metrics.values()) == {0, None}  # None: no recording of that style
 
 
 @pytest.mark.parametrize(
@@ -89,6 +92,30 @@ def test_one_critical_error(text, metric):
 def test_failure_misses_everything(status):
     metrics = result("", status)
     assert metrics["critical-error-rate"] == metrics["word-error-rate"] == 1
+
+
+CORRECTED = {
+    "parts": [
+        {"kind": None, "text": "Um, start metoprolol "},
+        {"kind": "cut", "text": "fifty, sorry,"},
+        {"kind": None, "text": " "},
+        {"kind": "num", "text": "twenty five milligrams"},
+        {"kind": None, "text": " daily."},
+    ]
+}
+
+
+@pytest.mark.parametrize(
+    ("text", "errors", "right"),
+    [
+        ("Um, start metoprolol 50, sorry, 25 mg daily.", 0, True),
+        ("Start metoprolol 25 mg daily.", 0, True),
+        ("Start metoprolol 50 mg daily.", 1, False),
+    ],
+)
+def test_words_taken_back_may_be_left_out(text, errors, right):
+    found, _, items = check(CORRECTED, text)
+    assert (found, items[0][1]) == (errors, right)
 
 
 def test_text_without_speech():

@@ -95,6 +95,19 @@ A published dataset never changes. New material is collected for `dictation-en/v
 
 Texts must be invented. A person may read them aloud only if they agree in writing to publish their voice. Never use recordings of real visits or patients, even anonymised or already public.
 
+### Record the same texts with another accent
+
+[`transcripts.md`](datasets/dictation-en/v1/transcripts.md) is the script to read. Using the same texts shows what the accent alone changes.
+
+1. Each speaker agrees in writing to publish their voice under CC BY 4.0. Keep the signed form private: never commit it.
+2. Read each text as it is written, with its hesitations and corrections. Stay silent where it says `[3 s]`. Use the speaker's usual pronunciation of the medicines.
+3. Save WAV files, 16 kHz, mono, 16 bit, named `<id>-<accent>-<speaker number>.wav`, such as `public-07-nigerian-01.wav`. Do not use names of people.
+4. Write a study with the accent, the device, the number of speakers and up to three example files. Say where the maintainer can get the rest.
+
+A synthetic voice with that accent works too: name the tool and its licence. A dictation stays in the split of its ID, `dev` or `public`, whoever reads it.
+
+[AfriSpeech-200](https://huggingface.co/datasets/intronhealth/afrispeech-200) already has real African voices reading clinical English. Its licence (CC BY-NC-SA 4.0) does not allow copying it here, but a study can measure models on it.
+
 ## Write a study
 
 `uv run bench new-study <slug>` creates the README to fill in. A study may contain scripts and small result files. Follow step 6 to check it.

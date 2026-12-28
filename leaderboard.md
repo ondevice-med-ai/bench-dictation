@@ -6,14 +6,18 @@ Compare quality within one suite. Compare times only between runs on the same de
 
 ## dictation-en-public-v1
 
-| Candidate | critical-error-rate | medication-error-rate | number-error-rate | negation-error-rate | side-error-rate | word-error-rate | text-without-speech | Cases | Abstained | Failed | Median time | Device | Check |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [faster-whisper-small/r1](submissions/faster-whisper-small/2026-12-28_rtx4050-laptop_matteolai/result.json) | 0.135 | 0.444444 | 0 | 0.107143 | 0 | 0.035052 | 0 | 46 | 2 | 0 | 2.2177 s/case | rtx4050-laptop | self-reported |
+| Candidate | critical-error-rate | medication-error-rate | number-error-rate | negation-error-rate | side-error-rate | critical-error-rate-plain | critical-error-rate-hesitant | critical-error-rate-long | critical-error-rate-noisy | word-error-rate | text-without-speech | Cases | Abstained | Failed | Median time | Device | Check |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [faster-whisper-small/r1](submissions/faster-whisper-small/2026-12-28_rtx4050-laptop_matteolai/result.json) | 0.088889 | 0.351351 | 0.002941 | 0.03 | 0 | 0.145 | 0.077778 | 0.058824 | 0.104762 | 0.026106 | 1 | 90 | 1 | 0 | 1.9052 s/case | rtx4050-laptop | self-reported |
 
 - **critical-error-rate**: Marked items (medicines, numbers, negations, sides) in all cases with speech. Wrong, missing or split items count as errors.
 - **medication-error-rate**: Marked medicines.
 - **number-error-rate**: Marked numbers, doses and values.
 - **negation-error-rate**: Marked negations.
 - **side-error-rate**: Marked left and right.
-- **word-error-rate**: Words of the references: substitutions, omissions and additions, after the normalisation of numbers and units.
+- **critical-error-rate-plain**: Marked items in fluent dictations.
+- **critical-error-rate-hesitant**: Marked items in dictations with hesitations, corrections and pauses.
+- **critical-error-rate-long**: Marked items in dictations of about one minute or more.
+- **critical-error-rate-noisy**: Marked items in recordings with background noise, of every style.
+- **word-error-rate**: Words of the references: substitutions, omissions and additions, after the normalisation of numbers and units. Hesitations such as "um" are ignored. Words taken back by the speaker may be kept or left out.
 - **text-without-speech**: Count of recordings without speech for which text was written.

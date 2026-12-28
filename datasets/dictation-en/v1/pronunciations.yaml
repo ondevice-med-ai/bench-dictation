@@ -2,27 +2,40 @@
 # us, gb: phonemes given to the voice, with the stress mark just before the stressed vowel.
 # source: MedlinePlus (medlineplus.gov/druginfo, US National Library of Medicine), Wiktionary (en.wiktionary.org)
 # or Kaiser Permanente (healthy.kaiserpermanente.org). When sources differ, one of them was followed.
-acetaminophen: {gb: "ɐsˌiːtəmˈɪnəfən", source: Wiktionary}
-amlodipine: {gb: "amlˈəʊdɪpˌiːn", source: "MedlinePlus: am loe' di peen"}
-amoxicillin: {us: "ɐmˌɑːksɪsˈɪlɪn", source: "MedlinePlus: a mox i sil' in"}
-apixaban: {gb: "ɐpˈɪksəbˌan", source: "MedlinePlus: a pix' a ban"}
-atorvastatin: {us: "ɐtˌɔːɹvəstˈætɪn", source: Wiktionary}
-bisoprolol: {us: "bɪsˈoʊpɹoʊlˌɔːl", source: "MedlinePlus: bis oh' proe lol"}
-budesonide: {gb: "bjuːdˈɛsənˌaɪd", source: "MedlinePlus: bue des' oh nide"}
-ceftriaxone: {us: "sˌɛftɹaɪˈæksoʊn", source: "MedlinePlus: sef try ax' one"}
-creatinine: {us: "kɹiːˈætɪnˌiːn", source: Wiktionary}
-enoxaparin: {gb: "ɪnˌɒksəpˈaɹɪn", source: "MedlinePlus: ee nox a pa' rin"}
-formoterol: {gb: "fɔːmˈəʊtəɹˌɒl", source: "MedlinePlus: for moh' te rol"}
-furosemide: {us: "fjʊɹˈoʊsəmˌaɪd", source: "MedlinePlus: fyoor oh' se mide"}
-glargine: {us: "ɡlˈɑːɹdʒiːn", source: "Kaiser Permanente: GLAR-jeen. MedlinePlus writes: glar' geen"}
-hydrochlorothiazide: {gb: "hˌaɪdɹəklˌɔːɹəθˈaɪəzˌaɪd", source: "MedlinePlus: hye droe klor oh thye' a zide"}
-levothyroxine: {us: "lˌiːvoʊθaɪɹˈɑːksiːn", source: "MedlinePlus: lee voe thye rox' een"}
-lisinopril: {us: "laɪsˈɪnəpɹˌɪl", source: "MedlinePlus: lyse in' oh pril"}
-metformin: {us: "mɛtfˈɔːɹmɪn", source: "MedlinePlus: met for' min"}
-naproxen: {us: "nəpɹˈɑːksən", source: "MedlinePlus: na prox' en"}
-pleural: {us: "plˈʊɹəl", source: Wiktionary}
+acetaminophen: {us: "ɐsˌiːɾəmˈɪnəfən", gb: "ɐsˌiːtəmˈɪnəfən", source: "Wiktionary"}
+amlodipine: {us: "æmlˈoʊdɪpˌiːn", gb: "amlˈəʊdɪpˌiːn", source: "MedlinePlus: am loe' di peen"}
+amoxicillin: {us: "ɐmˌɑːksɪsˈɪlɪn", gb: "ɐmˌɒksɪsˈɪlɪn", source: "MedlinePlus: a mox i sil' in"}
+apixaban: {us: "ɐpˈɪksəbˌæn", gb: "ɐpˈɪksəbˌan", source: "MedlinePlus: a pix' a ban"}
+atorvastatin: {us: "ɐtˌɔːɹvəstˈætɪn", gb: "ɐtˌɔːvəstˈatɪn", source: "Wiktionary"}
+bisoprolol: {us: "bɪsˈoʊpɹoʊlˌɔːl", gb: "bɪsˈəʊpɹəʊlˌɒl", source: "MedlinePlus: bis oh' proe lol"}
+budesonide: {us: "bjuːdˈɛsənˌaɪd", gb: "bjuːdˈɛsənˌaɪd", source: "MedlinePlus: bue des' oh nide"}
+ceftriaxone: {us: "sˌɛftɹaɪˈæksoʊn", gb: "sˌɛftɹaɪˈaksəʊn", source: "MedlinePlus: sef try ax' one"}
+ciprofloxacin: {us: "sˌɪpɹəflˈɑːksəsɪn", gb: "sˌɪpɹəflˈɒksəsɪn", source: "MedlinePlus: sip roe flox' a sin"}
+clopidogrel: {us: "kloʊpˈɪdəɡɹˌɛl", gb: "kləʊpˈɪdəɡɹˌɛl", source: "MedlinePlus: kloh pid' oh grel"}
+creatinine: {us: "kɹiːˈætɪnˌiːn", gb: "kɹiːˈatɪnˌiːn", source: "Wiktionary"}
+doxycycline: {us: "dˌɑːksɪsˈaɪkliːn", gb: "dˌɒksɪsˈaɪkliːn", source: "MedlinePlus: dox i sye' kleen"}
+enoxaparin: {us: "ɪnˌɑːksəpˈæɹɪn", gb: "ɪnˌɒksəpˈaɹɪn", source: "MedlinePlus: ee nox a pa' rin"}
+formoterol: {us: "fɔːɹmˈoʊɾəɹˌɔːl", gb: "fɔːmˈəʊtəɹˌɒl", source: "MedlinePlus: for moh' te rol"}
+furosemide: {us: "fjʊɹˈoʊsəmˌaɪd", gb: "fjʊɹˈəʊsəmˌaɪd", source: "MedlinePlus: fyoor oh' se mide"}
+gabapentin: {us: "ɡˈæbəpˌɛntɪn", gb: "ɡˈabəpˌɛntɪn", source: "MedlinePlus: ga' ba pen tin"}
+glargine: {us: "ɡlˈɑːɹdʒiːn", gb: "ɡlˈɑːdʒiːn", source: "Kaiser Permanente: GLAR-jeen. MedlinePlus writes: glar' geen"}
+hydrochlorothiazide: {us: "hˌaɪdɹəklˌɔːɹəθˈaɪəzˌaɪd", gb: "hˌaɪdɹəklˌɔːɹəθˈaɪəzˌaɪd", source: "MedlinePlus: hye droe klor oh thye' a zide"}
+levothyroxine: {us: "lˌiːvoʊθaɪɹˈɑːksiːn", gb: "lˌiːvəʊθaɪɹˈɒksiːn", source: "MedlinePlus: lee voe thye rox' een"}
+lisinopril: {us: "laɪsˈɪnəpɹˌɪl", gb: "laɪsˈɪnəpɹˌɪl", source: "MedlinePlus: lyse in' oh pril"}
+losartan: {us: "loʊsˈɑːɹtən", gb: "ləʊsˈɑːtən", source: "MedlinePlus: loe sar' tan"}
+metformin: {us: "mɛtfˈɔːɹmɪn", gb: "mɛtfˈɔːmɪn", source: "MedlinePlus: met for' min"}
+methotrexate: {us: "mˌɛθətɹˈɛkseɪt", gb: "mˌɛθətɹˈɛkseɪt", source: "MedlinePlus: meth oh trex' ate"}
+metoprolol: {us: "mətˈoʊpɹəlˌɔːl", gb: "mɪtˈɒpɹəlˌɒl", source: "Wiktionary; MedlinePlus: me toe' proe lole"}
+naproxen: {us: "nəpɹˈɑːksən", gb: "nəpɹˈɒksən", source: "MedlinePlus: na prox' en"}
+nitrofurantoin: {us: "nˌaɪtɹoʊfjʊɹˈæntɔɪn", gb: "nˌaɪtɹəʊfjʊɹˈantɔɪn", source: "MedlinePlus: nye troe fyoor an' toyn"}
+omeprazole: {us: "oʊmˈɛpɹəzˌoʊl", gb: "əʊmˈɛpɹəzˌəʊl", source: "Wiktionary; MedlinePlus: oh me' pray zol"}
+pantoprazole: {us: "pæntˈoʊpɹəzˌoʊl", gb: "pantˈəʊpɹəzˌəʊl", source: "MedlinePlus: pan toe' pra zole"}
+physiotherapist: {us: "fˌɪziːoʊθˈɛɹəpɪst", gb: "fˌɪziːəʊθˈɛɹəpɪst", source: "common word"}
+pleural: {us: "plˈʊɹəl", gb: "plˈʊəɹəl", source: "Wiktionary"}
 prednisone: {us: "pɹˈɛdnɪsˌoʊn", gb: "pɹˈɛdnɪzˌəʊn", source: "Wiktionary; MedlinePlus: pred' ni sone"}
-ramipril: {us: "ɹəmˈɪpɹɪl", source: "MedlinePlus: ra mi' pril"}
-salbutamol: {gb: "salbjˈuːtəmˌɒl", source: Wiktionary}
-sertraline: {us: "sˈɜːtɹəlˌiːn", source: "MedlinePlus: ser' tra leen"}
-spironolactone: {us: "spˌaɪɹənoʊlˈæktoʊn", source: Wiktionary}
+ramipril: {us: "ɹəmˈɪpɹɪl", gb: "ɹəmˈɪpɹɪl", source: "MedlinePlus: ra mi' pril"}
+rosuvastatin: {us: "ɹoʊsˌuːvəstˈætɪn", gb: "ɹəʊsˌuːvəstˈatɪn", source: "MedlinePlus: roe soo va stat' in"}
+salbutamol: {us: "sælbjˈuːtəmˌɔːl", gb: "salbjˈuːtəmˌɒl", source: "Wiktionary"}
+sertraline: {us: "sˈɜːtɹəlˌiːn", gb: "sˈɜːtɹəlˌiːn", source: "MedlinePlus: ser' tra leen"}
+spironolactone: {us: "spˌaɪɹənoʊlˈæktoʊn", gb: "spˌaɪɹənəʊlˈaktəʊn", source: "Wiktionary"}
+ultrasound: {us: "ˈʌltɹəsˌaʊnd", gb: "ˈʌltɹəsˌaʊnd", source: "common word"}

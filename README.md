@@ -7,7 +7,7 @@ This repository measures it: synthetic dictations, known answers, one scorer for
 | | |
 |---|---|
 | **The task** | [TASK.md](TASK.md): what goes in, what must come out, what counts as an error |
-| **The data** | [dictation-en v1](datasets/dictation-en/v1/README.md): 28 invented dictations in English, each clean and with background noise |
+| **The data** | [dictation-en v1](datasets/dictation-en/v1/README.md): 56 invented dictations in English: fluent, hesitant and long, each clean and with background noise |
 | **The results** | [Leaderboard](leaderboard.md) |
 | **The baseline** | [`faster-whisper-small`](candidates/faster-whisper-small/r1/adapter.py): Whisper small on an ordinary processor |
 
@@ -15,7 +15,13 @@ Here one person dictates. Transcribing a whole visit, with several people speaki
 
 ## Results so far
 
-Only the baseline has been measured, on a laptop processor. It wrote all 106 numbers and doses correctly, but got **24 of 54 medicines wrong**: "atorvastatin" became "a torvastatin". It took about 2 seconds per dictation.
+Only the baseline has been measured, on a laptop processor.
+
+- **Numbers and doses:** 1 error in 340.
+- **Medicines: 52 wrong out of 148.** "Atorvastatin" became "a torvastatin".
+- **Noise:** 33 critical errors with background noise, 23 without, on the same dictations.
+- **No speech:** it wrote "You" when there was only noise.
+- **Time:** about 2 seconds for a short dictation and 11 for one of a minute.
 
 So the most useful improvement today is recognising the names of medicines, without losing speed. The voices are synthetic: read the [limits](TASK.md#limits-of-these-results) before quoting a number.
 
@@ -40,6 +46,7 @@ If your model is an existing one made faster, say which one it starts from. The 
 ## Other ways to help
 
 - **Clinicians:** open an issue to tell us which errors would be dangerous, and which dictations sound unrealistic. You do not need to write code.
+- **Lend your accent:** [read the same texts](AGENTS.md#record-the-same-texts-with-another-accent) in your own English. African and Indian accents are the first we need.
 - **Run a published model on your computer:** `uv run bench reproduce` shows whether the result holds elsewhere.
 - **Found a mistake** in the data or the scoring: open an issue. Published data and results never change; a correction becomes a new version.
 

@@ -19,10 +19,15 @@ SAME = {
     "microgram": "mcg", "micrograms": "mcg", "ug": "mcg", "μg": "mcg",
     "gram": "g", "grams": "g", "gm": "g", "kilogram": "kg", "kilograms": "kg", "kilo": "kg", "kilos": "kg", "kgs": "kg",
     "milliliter": "ml", "milliliters": "ml", "millilitre": "ml", "millilitres": "ml",
+    "centimeter": "cm", "centimeters": "cm", "centimetre": "cm", "centimetres": "cm",
+    "millimeter": "mm", "millimeters": "mm", "millimetre": "mm", "millimetres": "mm",
     "deciliter": "dl", "decilitre": "dl", "liter": "l", "litre": "l", "liters": "l", "litres": "l",
     "haemoglobin": "hemoglobin", "diarrhoea": "diarrhea", "oedema": "edema", "anaemia": "anemia",
 }
+# Hesitations do not count, whether they are written or left out.
+HESITATIONS = {"um", "umm", "uhm", "uh", "uhh", "ah", "erm", "hmm", "mhm"}
 PHRASES = [
+    (r"\bi[ .]*n[ .]*r\b", " inr "),
     (r"\bbpm\b", " beats per minute "),
     (r"\bcannot\b|\bcan't\b", " can not "),
     (r"\bwon't\b", " will not "),
@@ -87,4 +92,4 @@ def normalise(text: str) -> list[str]:
     words = re.findall(r"\d+(?:\.\d+)?|[^\W\d_]+", text)
     # 7.50 and 7.5 are the same value
     words = [word.rstrip("0").rstrip(".") if "." in word else word for word in words]
-    return numbers([SAME.get(word, word) for word in words])
+    return numbers([SAME.get(word, word) for word in words if word not in HESITATIONS])

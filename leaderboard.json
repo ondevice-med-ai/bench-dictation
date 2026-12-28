@@ -30,8 +30,28 @@
           "tolerance_absolute": 0.05,
           "direction": "lower"
         },
+        "critical-error-rate-plain": {
+          "denominator": "Marked items in fluent dictations.",
+          "tolerance_absolute": 0.04,
+          "direction": "lower"
+        },
+        "critical-error-rate-hesitant": {
+          "denominator": "Marked items in dictations with hesitations, corrections and pauses.",
+          "tolerance_absolute": 0.04,
+          "direction": "lower"
+        },
+        "critical-error-rate-long": {
+          "denominator": "Marked items in dictations of about one minute or more.",
+          "tolerance_absolute": 0.04,
+          "direction": "lower"
+        },
+        "critical-error-rate-noisy": {
+          "denominator": "Marked items in recordings with background noise, of every style.",
+          "tolerance_absolute": 0.04,
+          "direction": "lower"
+        },
         "word-error-rate": {
-          "denominator": "Words of the references: substitutions, omissions and additions, after the normalisation of numbers and units.",
+          "denominator": "Words of the references: substitutions, omissions and additions, after the normalisation of numbers and units. Hesitations such as \"um\" are ignored. Words taken back by the speaker may be kept or left out.",
           "tolerance_absolute": 0.02,
           "direction": "lower"
         },
@@ -69,27 +89,31 @@
             }
           },
           "counts": {
-            "total": 46,
-            "ok": 44,
-            "abstained": 2,
+            "total": 90,
+            "ok": 89,
+            "abstained": 1,
             "failed": 0
           },
           "metrics": {
-            "critical-error-rate": 0.135,
-            "medication-error-rate": 0.444444,
-            "number-error-rate": 0.0,
-            "negation-error-rate": 0.107143,
+            "critical-error-rate": 0.088889,
+            "medication-error-rate": 0.351351,
+            "number-error-rate": 0.002941,
+            "negation-error-rate": 0.03,
             "side-error-rate": 0.0,
-            "word-error-rate": 0.035052,
-            "text-without-speech": 0
+            "critical-error-rate-plain": 0.145,
+            "critical-error-rate-hesitant": 0.077778,
+            "critical-error-rate-long": 0.058824,
+            "critical-error-rate-noisy": 0.104762,
+            "word-error-rate": 0.026106,
+            "text-without-speech": 1
           },
           "timing": {
             "scope": "warm-end-to-end",
             "unit": "s/case",
-            "repeats": 2,
-            "samples": 92,
-            "median": 2.2177,
-            "p95": 6.247
+            "repeats": 1,
+            "samples": 90,
+            "median": 1.9052,
+            "p95": 12.0071
           }
         }
       ]

@@ -10,10 +10,10 @@
     "id": "dictation-en",
     "version": "v1",
     "split": "public",
-    "manifest_sha256": "5a2ba4984eeca856c2d7d424584ad6b168d11a2452e6d3b58f46d1050da3c7e1"
+    "manifest_sha256": "73e33ad904bed93493087831b276afbf60e62b59b2ff9a70be1455c2e71727de"
   },
   "scorer": {
-    "sha256": "a8fb1c8a47c5e99e78affdee4347ae5c8bd0a1515d030e26f6c77ca0ff0cf0d1"
+    "sha256": "beb6625125348e77f4ddd18882d54eee2d69f7257a4c56ac4cf91ea429138f81"
   },
   "selectors": {
     "languages": [],
@@ -27,9 +27,9 @@
       "room-noise"
     ],
     "seed": 42,
-    "repeats": 2,
+    "repeats": 1,
     "quality_repeat": 1,
-    "timeout_ms": 120000,
+    "timeout_ms": 600000,
     "timing_scope": "warm-end-to-end",
     "timing_unit": "s/case"
   },
@@ -59,8 +59,28 @@
       "tolerance_absolute": 0.05,
       "direction": "lower"
     },
+    "critical-error-rate-plain": {
+      "denominator": "Marked items in fluent dictations.",
+      "tolerance_absolute": 0.04,
+      "direction": "lower"
+    },
+    "critical-error-rate-hesitant": {
+      "denominator": "Marked items in dictations with hesitations, corrections and pauses.",
+      "tolerance_absolute": 0.04,
+      "direction": "lower"
+    },
+    "critical-error-rate-long": {
+      "denominator": "Marked items in dictations of about one minute or more.",
+      "tolerance_absolute": 0.04,
+      "direction": "lower"
+    },
+    "critical-error-rate-noisy": {
+      "denominator": "Marked items in recordings with background noise, of every style.",
+      "tolerance_absolute": 0.04,
+      "direction": "lower"
+    },
     "word-error-rate": {
-      "denominator": "Words of the references: substitutions, omissions and additions, after the normalisation of numbers and units.",
+      "denominator": "Words of the references: substitutions, omissions and additions, after the normalisation of numbers and units. Hesitations such as \"um\" are ignored. Words taken back by the speaker may be kept or left out.",
       "tolerance_absolute": 0.02,
       "direction": "lower"
     },
