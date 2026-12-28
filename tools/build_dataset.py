@@ -37,6 +37,20 @@ def parts(marked: str) -> list[dict]:
     return found
 
 
+def phonemes(voice: Kokoro, text: str, accent: str, corrections: dict) -> str:
+    """The sounds to read, with the words of pronunciations.yaml corrected."""
+    language = f"en-{accent}"
+    sounds = voice.tokenizer.phonemize(text, language)
+    for word, correction in corrections.items():
+        if not re.search(rf"\b{word}\b", text, re.IGNORECASE):
+            continue
+        wrong = voice.tokenizer.phonemize(word, language)
+        if accent not in correction or wrong not in sounds:
+            sys.exit(f"{word}: no {accent} correction, or its sounds were not found in: {sounds}")
+        sounds = sounds.replace(wrong, correction[accent])
+    return sounds
+
+
 def room_noise(samples: int, random: np.random.Generator) -> np.ndarray:
     """Noise with more energy at low frequencies, like a ventilated room, plus mains hum. Level 1."""
     spectrum = np.fft.rfft(random.standard_normal(samples))
@@ -72,12 +86,14 @@ def main() -> None:
         })
 
     texts = yaml.safe_load((FOLDER / "texts.yaml").read_text(encoding="utf-8"))
+    corrections = yaml.safe_load((FOLDER / "pronunciations.yaml").read_text(encoding="utf-8"))
     for split in ("dev", "public"):
         for number, marked in enumerate(texts[split], 1):
             pieces = parts(marked)
             text = "".join(piece["text"] for piece in pieces)
             speaker = VOICES[split][(number - 1) % len(VOICES[split])]
-            speech, rate = voice.create(text, voice=speaker, lang="en-gb" if speaker[0] == "b" else "en-us")
+            sounds = phonemes(voice, text, "gb" if speaker[0] == "b" else "us", corrections)
+            speech, rate = voice.create(sounds, voice=speaker, is_phonemes=True)
             speech = np.concatenate([np.zeros(RATE // 4), resample(speech, rate), np.zeros(RATE // 4)])
             speech *= 0.5 / np.abs(speech).max()
             level = np.sqrt((speech**2).mean()) / 10 ** (NOISE_SNR_DB / 20)

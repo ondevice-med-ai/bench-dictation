@@ -15,8 +15,9 @@ The voices are American and British, and no voice is in both splits. The public 
 
 1. The texts in [`texts.yaml`](texts.yaml) were invented for this benchmark. Critical items are marked in them.
 2. [`tools/build_dataset.py`](../../../tools/build_dataset.py) read them with [Kokoro 82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0) through `kokoro-onnx` 0.7.0.
-3. The noisy version adds generated room noise and mains hum, 10 dB below the voice.
-4. Two controls have no speech: near silence and room noise.
+3. The sounds of 24 words, such as prednisone and amlodipine, were wrong or stressed in the wrong place. They were corrected with MedlinePlus and other public sources: see [`pronunciations.yaml`](pronunciations.yaml).
+4. The noisy version adds generated room noise and mains hum, 10 dB below the voice.
+5. Two controls have no speech: near silence and room noise.
 
 | File | SHA-256 |
 |---|---|
@@ -44,4 +45,8 @@ A recording without speech has the reference `{"status": "abstain"}`.
 
 ## Limits
 
-No clinician has reviewed the texts yet, and nobody has checked the pronunciation of every medicine by ear. As a first check, a larger model ([Whisper large-v3 turbo](https://huggingface.co/deepdml/faster-whisper-large-v3-turbo-ct2), 8-bit) transcribed the 28 clean dictations: it got 8 of the 31 medicines wrong, against 17 for the baseline. Some of those 8, such as furosemide and amoxicillin, may be pronounced badly by the synthetic voice. The speech has no hesitations, corrections or spoken punctuation.
+- No clinician has reviewed the texts yet. The pronunciation of every medicine was checked against published sources, not by a clinician's ear. Some medicines have more than one accepted pronunciation; the dataset uses one.
+- Only American and British accents. Other accents, such as African and Indian English, are planned for a later version.
+- The speech has no hesitations, corrections or spoken punctuation.
+
+As a check, a larger model ([Whisper large-v3 turbo](https://huggingface.co/deepdml/faster-whisper-large-v3-turbo-ct2), 8-bit) transcribed the 28 clean dictations. It got 4 of the 31 medicines wrong, against 11 for the baseline.

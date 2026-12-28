@@ -34,7 +34,7 @@ Writing style does not count. Before comparing, the scorer ignores capitals and 
 ## Limits of these results
 
 - The voices are synthetic, clear and few. Real dictation is harder, so expect more errors in practice.
-- A synthetic voice can mispronounce a medicine. Such an error affects every model.
+- Only American and British accents are included. The pronunciation of medicines was [corrected with public sources](datasets/dictation-en/v1/pronunciations.yaml), but no clinician has checked it by ear.
 - The references are public, so results are retrospective, not blind.
 - The set is small: do not read much into small differences.
 
@@ -42,7 +42,7 @@ Writing style does not count. Before comparing, the scorer ignores capitals and 
 
 Each can be a [study](AGENTS.md#write-a-study).
 
-1. **Accents and real voices:** how much is lost with speakers from different countries reading invented texts?
+1. **Accents and real voices:** how much is lost with African, Indian and other accents, and with real people reading invented texts?
 2. **Languages:** Italian, French and Spanish need their own texts and number rules. Which models handle all of them?
 3. **Live text:** how should we measure a model that writes while the person is still speaking?
 4. **Clean-up:** some tools remove hesitations and rewrite sentences. How do we check that the meaning does not change?

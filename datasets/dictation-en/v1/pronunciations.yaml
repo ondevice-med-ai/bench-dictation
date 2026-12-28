@@ -1,0 +1,28 @@
+# Words whose sounds or stress were corrected for the voice, checked on 2026-12-28.
+# us, gb: phonemes given to the voice, with the stress mark just before the stressed vowel.
+# source: MedlinePlus (medlineplus.gov/druginfo, US National Library of Medicine), Wiktionary (en.wiktionary.org)
+# or Kaiser Permanente (healthy.kaiserpermanente.org). When sources differ, one of them was followed.
+acetaminophen: {gb: "ɐsˌiːtəmˈɪnəfən", source: Wiktionary}
+amlodipine: {gb: "amlˈəʊdɪpˌiːn", source: "MedlinePlus: am loe' di peen"}
+amoxicillin: {us: "ɐmˌɑːksɪsˈɪlɪn", source: "MedlinePlus: a mox i sil' in"}
+apixaban: {gb: "ɐpˈɪksəbˌan", source: "MedlinePlus: a pix' a ban"}
+atorvastatin: {us: "ɐtˌɔːɹvəstˈætɪn", source: Wiktionary}
+bisoprolol: {us: "bɪsˈoʊpɹoʊlˌɔːl", source: "MedlinePlus: bis oh' proe lol"}
+budesonide: {gb: "bjuːdˈɛsənˌaɪd", source: "MedlinePlus: bue des' oh nide"}
+ceftriaxone: {us: "sˌɛftɹaɪˈæksoʊn", source: "MedlinePlus: sef try ax' one"}
+creatinine: {us: "kɹiːˈætɪnˌiːn", source: Wiktionary}
+enoxaparin: {gb: "ɪnˌɒksəpˈaɹɪn", source: "MedlinePlus: ee nox a pa' rin"}
+formoterol: {gb: "fɔːmˈəʊtəɹˌɒl", source: "MedlinePlus: for moh' te rol"}
+furosemide: {us: "fjʊɹˈoʊsəmˌaɪd", source: "MedlinePlus: fyoor oh' se mide"}
+glargine: {us: "ɡlˈɑːɹdʒiːn", source: "Kaiser Permanente: GLAR-jeen. MedlinePlus writes: glar' geen"}
+hydrochlorothiazide: {gb: "hˌaɪdɹəklˌɔːɹəθˈaɪəzˌaɪd", source: "MedlinePlus: hye droe klor oh thye' a zide"}
+levothyroxine: {us: "lˌiːvoʊθaɪɹˈɑːksiːn", source: "MedlinePlus: lee voe thye rox' een"}
+lisinopril: {us: "laɪsˈɪnəpɹˌɪl", source: "MedlinePlus: lyse in' oh pril"}
+metformin: {us: "mɛtfˈɔːɹmɪn", source: "MedlinePlus: met for' min"}
+naproxen: {us: "nəpɹˈɑːksən", source: "MedlinePlus: na prox' en"}
+pleural: {us: "plˈʊɹəl", source: Wiktionary}
+prednisone: {us: "pɹˈɛdnɪsˌoʊn", gb: "pɹˈɛdnɪzˌəʊn", source: "Wiktionary; MedlinePlus: pred' ni sone"}
+ramipril: {us: "ɹəmˈɪpɹɪl", source: "MedlinePlus: ra mi' pril"}
+salbutamol: {gb: "salbjˈuːtəmˌɒl", source: Wiktionary}
+sertraline: {us: "sˈɜːtɹəlˌiːn", source: "MedlinePlus: ser' tra leen"}
+spironolactone: {us: "spˌaɪɹənoʊlˈæktoʊn", source: Wiktionary}

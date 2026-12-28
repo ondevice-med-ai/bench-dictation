@@ -10,7 +10,7 @@
     "id": "dictation-en",
     "version": "v1",
     "split": "dev",
-    "manifest_sha256": "dced4f847b899bfbd961296a34a873ef564519eed163be544227cb7f25aca082"
+    "manifest_sha256": "5a2ba4984eeca856c2d7d424584ad6b168d11a2452e6d3b58f46d1050da3c7e1"
   },
   "scorer": {
     "sha256": "a8fb1c8a47c5e99e78affdee4347ae5c8bd0a1515d030e26f6c77ca0ff0cf0d1"

@@ -15,7 +15,7 @@ Here one person dictates. Transcribing a whole visit, with several people speaki
 
 ## Results so far
 
-Only the baseline has been measured, on a laptop processor. It wrote almost every number and dose correctly (1 error in 106), but got **33 of 54 medicines wrong**: "sertraline" became "search-reline". It also wrote a word when there was only background noise. It took about 2 seconds per dictation.
+Only the baseline has been measured, on a laptop processor. It wrote all 106 numbers and doses correctly, but got **24 of 54 medicines wrong**: "atorvastatin" became "a torvastatin". It took about 2 seconds per dictation.
 
 So the most useful improvement today is recognising the names of medicines, without losing speed. The voices are synthetic: read the [limits](TASK.md#limits-of-these-results) before quoting a number.
 

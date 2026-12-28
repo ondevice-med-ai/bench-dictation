@@ -9,7 +9,7 @@
   "candidate": "faster-whisper-small/r1",
   "candidate_sha256": "5f61300a035cb741b8f8cb34347c47878f72d45fcd2c5e2e4fb4c68bdb5889d4",
   "suite": "dictation-en-public-v1",
-  "suite_sha256": "137c2c674bea5b716239bd31cea150c40ba57c9afc03345c92edec4f330c03d1",
+  "suite_sha256": "003a65af1d5a9e161c6edc0580889ac2a64b9022a62b9bcf1f8d3581e2e339cf",
   "seed": 42,
   "evidence_class": "retrospective",
   "environment": {
@@ -28,28 +28,28 @@
       "power": "plugged-in"
     }
   },
-  "predictions_sha256": "615ba52086c0cf8882d99e17bbc61457a4f8f3e19163e655015e5ec41d3e9c9a",
+  "predictions_sha256": "87b211776f79b868ab40da7bf159d8a813b40bed89f6763fc24e29b0dd1ea663",
   "counts": {
     "total": 46,
-    "ok": 45,
-    "abstained": 1,
+    "ok": 44,
+    "abstained": 2,
     "failed": 0
   },
   "metrics": {
-    "critical-error-rate": 0.18,
-    "medication-error-rate": 0.611111,
-    "number-error-rate": 0.009434,
-    "negation-error-rate": 0.071429,
+    "critical-error-rate": 0.135,
+    "medication-error-rate": 0.444444,
+    "number-error-rate": 0.0,
+    "negation-error-rate": 0.107143,
     "side-error-rate": 0.0,
-    "word-error-rate": 0.053608,
-    "text-without-speech": 1
+    "word-error-rate": 0.035052,
+    "text-without-speech": 0
   },
   "timing": {
     "scope": "warm-end-to-end",
     "unit": "s/case",
     "repeats": 2,
     "samples": 92,
-    "median": 1.7994,
-    "p95": 3.7701
+    "median": 2.2177,
+    "p95": 6.247
   }
 }

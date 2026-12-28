@@ -8,7 +8,7 @@ Compare quality within one suite. Compare times only between runs on the same de
 
 | Candidate | critical-error-rate | medication-error-rate | number-error-rate | negation-error-rate | side-error-rate | word-error-rate | text-without-speech | Cases | Abstained | Failed | Median time | Device | Check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [faster-whisper-small/r1](submissions/faster-whisper-small/2026-12-28_rtx4050-laptop_matteolai/result.json) | 0.18 | 0.611111 | 0.009434 | 0.071429 | 0 | 0.053608 | 1 | 46 | 1 | 0 | 1.7994 s/case | rtx4050-laptop | self-reported |
+| [faster-whisper-small/r1](submissions/faster-whisper-small/2026-12-28_rtx4050-laptop_matteolai/result.json) | 0.135 | 0.444444 | 0 | 0.107143 | 0 | 0.035052 | 0 | 46 | 2 | 0 | 2.2177 s/case | rtx4050-laptop | self-reported |
 
 - **critical-error-rate**: Marked items (medicines, numbers, negations, sides) in all cases with speech. Wrong, missing or split items count as errors.
 - **medication-error-rate**: Marked medicines.
